@@ -1,0 +1,190 @@
+[
+  {
+    "title": "Light, heat and the electrical connection",
+    "intro": "In a high-light operating case, the rose lamps alone can exceed the original annual electricity budget for that entire crop. Get a utility study and a canopy lighting plan before committing to a parcel.",
+    "body": [
+      [
+        "Climate zones",
+        "Separate roses, warm lisianthus, root-cooled alstroemeria, bulb rooting and finishing. Give each compartment independent screens, air circulation, temperature and humidity probes, root sensors and light logging. A Priva Connext controller could coordinate valves and vents. Dutch rose researchers used LI-COR 190 light sensors and separate heat and power meters."
+      ],
+      [
+        "Light at the crop",
+        "Take the Dutch trial’s lower supplemental intensity of 240 µmol/m²/s across 10,720 m² of roses. Assume 80% of fixture photons reach the target. With 2,150 µmol/s per Philips GreenPower compact fixture, round up to 1,496 fixtures. Verify shadows, edge loss, mounting height, spectral choice and uniformity before ordering."
+      ],
+      [
+        "Electricity budget",
+        "At 700 W maximum each, connected lighting is 1.047 MW. A 4,800-hour full-load scenario uses 5.03 GWh, exceeding the prior 435 kWh/m² rose allowance by 0.36 GWh or roughly $55,000 at 15.2¢/kWh before pumps and fans. Measure daylight, dim to the remaining daily target and preserve cultivar-specific dark periods."
+      ],
+      [
+        "Heat rejection",
+        "The Dutch 2020 trial used 653 kWh/m² for lights and recorded 1,143 MJ/m² of heating and 761 MJ/m² of cooling. Scaled to this rose block, those thermal quantities would equal 3.40 and 2.27 GWh respectively. Model hourly coincidence before crediting recovered heat from fan coils or refrigeration. Provide a summer rejection path."
+      ],
+      [
+        "Winter stress",
+        "For each 1,000 m² of exposed single glazing at a 30°C difference, the ASAE reference coefficient of 6.2 W/m²·K implies 186 kW of envelope loss. A thermal blanket at 4.0 implies 120 kW. Add infiltration, humidity control and startup demand. Use actual roof and wall areas and local design weather."
+      ],
+      [
+        "Utility request",
+        "The original 12.36 GWh annual farm estimate averages 1.41 MW. Request a study of simultaneous lights, compressors, pumps and motor starts. Price demand charges, transformer lead time and the peak with a failed heat-recovery circuit."
+      ]
+    ],
+    "refs": [
+      [
+        "Wageningen WPR-1145",
+        "https://edepot.wur.nl/569124#page=8"
+      ],
+      [
+        "Signify fixtures",
+        "https://www.assets.signify.com/is/content/Signify/Assets/philips-lighting/united-states/20250310-442294409602l-philips-led-tlc-23-2024-april.pdf#page=2"
+      ],
+      [
+        "ASAE heat loss",
+        "https://ceac.arizona.edu/sites/default/files/asae_-_heating_ventilating_and_cooling_greenhouses.pdf#page=2"
+      ],
+      [
+        "Priva controls",
+        "https://www.priva.com/horticulture/solutions/climate-and-process-computers"
+      ]
+    ]
+  },
+  {
+    "title": "Water, nutrition and recovery",
+    "intro": "Size the source, irrigation pumps and drain treatment separately. They face different peak flows. Every crop zone needs a measurable water balance and a way to isolate questionable return water.",
+    "body": [
+      [
+        "Before site purchase",
+        "Test source water for pH, alkalinity, conductivity, hardness, sodium and chloride. Check seasonal variation and supply interruption history. NJDEP flags agricultural or horticultural ground or surface water diversion capacity above 100,000 US gallons per day for certification or registration review. Confirm local requirements with the county agent."
+      ],
+      [
+        "Peak-day scenario",
+        "Assume a hot-day gross application of 10.5 L/m² across 39,822 m² of canopy. That is 418 m³ delivered. If 25% drains back and 80% of that is suitable for reuse, recover 84 m³. Fresh makeup would be 335 m³, about 88,400 US gallons before washing and other uses. Test a day without recovery."
+      ],
+      [
+        "Buffer and source",
+        "A six-hour interruption at that average daily makeup rate consumes about 84 m³. Actual reserve must cover the irrigation schedule and unusable tank volume. Supplying 335 m³ in 12 hours takes about 123 US gallons per minute. Check diversion capacity even if daily consumption appears below the state threshold."
+      ],
+      [
+        "Flow by valve",
+        "A Dutch rose trial used 7.5 plants per net m² and one 1.6 L/h emitter per plant. A 1,000 m² net zone therefore calls for 12 m³/h while watering. Three simultaneous zones draw 36 m³/h. Check pressure at the furthest emitter. Priva’s in-line NutriJet family spans roughly 5–80 m³/h with paired pH and conductivity measurements."
+      ],
+      [
+        "Separate returns",
+        "Route substrate drainage to a dedicated buffer, filtration and validated treatment before blending. Keep bulb water, bucket-wash discharge and stormwater separate. Select a Vialux unit against measured ultraviolet transmission and flow. Divert off-spec water to hold. Reconcile disposal volumes and nutrient discharge with the site permit."
+      ],
+      [
+        "Commissioning",
+        "Weigh sample drains, compare head and tail emitter volumes, reconcile supply meters and verify probe readings against independent samples. Conductivity alone cannot reveal which individual salts are accumulating. Trend laboratory results before increasing reuse."
+      ]
+    ],
+    "refs": [
+      [
+        "NJDEP diversions",
+        "https://dep.nj.gov/watersupply/water-allocation/agricultural-certifications-registrations/"
+      ],
+      [
+        "Penn State tests",
+        "https://extension.psu.edu/interpreting-irrigation-water-tests"
+      ],
+      [
+        "Rose emitters",
+        "https://edepot.wur.nl/569124#page=13"
+      ],
+      [
+        "NutriJet",
+        "https://www.priva.com/horticulture/solutions/greenhouse-water-systems/priva-nutri-line/nutrijet"
+      ],
+      [
+        "Vialux",
+        "https://www.priva.com/horticulture/solutions/greenhouse-water-systems/priva-vialux-line"
+      ]
+    ]
+  },
+  {
+    "title": "Controls, traceability and outages",
+    "intro": "The farm and 1,700 m² city hub need an operating record for each bouquet. Trace which stems entered it, where they were held and what happens when a shipment or machine fails.",
+    "body": [
+      [
+        "Control boundaries",
+        "Keep machine motion and local climate loops on their respective controllers. Exchange job number, recipe revision, state, good counts, rejects and fault codes through vendor-supported interfaces such as OPC UA. Ask every supplier for a complete point list and offline behavior. Budget adapters where native support is missing."
+      ],
+      [
+        "Farm to hub",
+        "Assign each harvest lot a cultivar, compartment, time, maturity grade and count. Scan it into buckets and associate those with a uniquely labeled shipment unit. Keep reusable cart identity separate from contents. GS1 EPCIS 2.0 supports aggregation events, transformations and time-stamped sensor histories."
+      ],
+      [
+        "Temperature evidence",
+        "Put a validated logger in a representative load and check product temperatures at receipt. The Testo 184 T3 stores 40,000 readings and specifies ±0.5°C accuracy. A five-minute sample period produces 288 readings daily. A downloaded logger supplies history. Live alerts require a connected device and a tested escalation route."
+      ],
+      [
+        "Lot reconciliation",
+        "For 100 gifts using four roses, five tulips, four lisianthus and three supporting stems, consume 400, 500, 400 and 300 stems respectively. If 540 tulips arrive, 12 fail inspection and 500 ship, 28 must remain. Scan changes at each feeder refill. Hold affected batches if the count or provenance fails to reconcile."
+      ],
+      [
+        "Loss of service",
+        "List critical pumps, climate drives, cold rooms, instruments and controls on a separate load schedule. Specify backup power against starting currents and runtime. Test automatic transfer, local alarms and standby pumps under qualified supervision. Shed discretionary lighting first. Keep a local copy of approved orders and recipes at the hub."
+      ],
+      [
+        "Acceptance drill",
+        "Disconnect the scheduling link in a supervised trial, finish the authorized batch, restore service and reconcile once. Then place one lot on hold. Demonstrate that quality staff can locate every affected bucket, finished bouquet and route without blocking unrelated stock. Log release decisions and confirm counts after restart."
+      ]
+    ],
+    "refs": [
+      [
+        "OPC UA scope",
+        "https://reference.opcfoundation.org/specs/OPC-10000-1/4.1"
+      ],
+      [
+        "GS1 EPCIS 2.0",
+        "https://www.gs1.org/docs/epcis/epcis_2-0_launch.pdf#page=2"
+      ],
+      [
+        "GS1 logistics IDs",
+        "https://support.gs1.org/support/solutions/articles/43000734289-what-is-a-logistics-unit-and-how-is-it-identified-"
+      ],
+      [
+        "Testo 184 manual",
+        "https://static.testo.com/image/upload/Instruction-manual-and-Software/Instruction-manuals/testo-184-instruction-manual-us#page=4"
+      ]
+    ]
+  },
+  {
+    "title": "What stacking changes in Queens",
+    "intro": "This three-tier room is a proposed experiment. Compare output per floor square meter and per kilowatt-hour against daylight production with the same cultivar, plugs and quality grade.",
+    "body": [
+      [
+        "Room versus building",
+        "Nine sections of 2.4 × 1 m give 21.6 m² of crop per rack. At the intensive yield, the lisianthus program takes about 289 such racks. Across all crops, three tiers using 65% of floor space imply 20,422 m² of growing floor plus the 1,700 m² hub. Test access and utility rooms on a full layout. Tall shrubs can invalidate three tiers."
+      ],
+      [
+        "Photons",
+        "A hypothetical 400 µmol/m²/s for 22 hours delivers 31.68 mol/m²/day. At 3.07 µmol/J and 80% delivery, lights draw 163 W/m². That is 1,308 kWh/m²/year before air treatment, more than the 1,230 kWh/m² assumed for this indoor crop. A Dutch supplemental-light trial cannot validate a sole-source recipe."
+      ],
+      [
+        "Heat and humidity",
+        "Budget about 3.52 kW of lighting per rack at that setting. Size coils for the energy balance, including sensible and latent loads. Each liter transpired transfers roughly 0.68 kWh into water vapor. Avoid adding the same lamp energy twice. Measure condensate, air enthalpy and crop temperature at each level."
+      ],
+      [
+        "Access versus density",
+        "Lift out crop modules or bring operators to the upper tiers on a rated platform. Check overhead clearance for support nets, ventilation and wash access. Verify saturated mass, drainage, containment and mobile point loads with a structural engineer. Isolate one leaking tier without shutting down the rest."
+      ],
+      [
+        "Investment test",
+        "The building study assumes 41.69 GWh annually for the farm. At $0.19/kWh that costs $7.92M before hub electricity. Each one-cent reduction is worth $417,000 a year. Trial one rack alongside a daylight control. Sell by measured grade, shelf life and date reliability before multiplying racks."
+      ]
+    ],
+    "refs": [
+      [
+        "Dutch trial",
+        "https://www.kasalsenergiebron.nl/content/onderzoeken/2025/24008_Eindrapport_Lisianthus_toekomstbestendig_stap_drie.pdf#page=7"
+      ],
+      [
+        "Signify fixtures",
+        "https://www.assets.signify.com/is/content/Signify/Assets/philips-lighting/united-states/20250310-442294409602l-philips-led-tlc-23-2024-april.pdf#page=2"
+      ],
+      [
+        "Con Edison reference",
+        "https://www.coned.com/-/media/files/coned/documents/rates/electric/average-monthly-electric-bills.pdf#page=6"
+      ]
+    ]
+  }
+]

@@ -2,9 +2,11 @@ node_modules/
 dist/
 src/assets/
 src/schedules/
-src/sig24.glb
+src/generated/
 *.log
 .DS_Store
 .env
 .env.*
 !.env.example
+fluer-pilot.json
+fluer-synthetic.json

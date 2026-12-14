@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Tulips start with a supply calendar",
+    "intro": "Local flowering still depends on imported bulbs. Tie each color promise to a named cultivar, batch, chilling history and credible harvest window. Offer substitutions whenever that window is uncertain.",
+    "body": [
+      ["Order the season", "Bloomia’s FY2026 filing reports about 80% of bulbs from the Netherlands and 20% from the Southern Hemisphere. It describes conditioning abroad and ocean shipping before US rooting. Secure supply by month from multiple producers. Winter availability from a single vendor cannot establish summer continuity."],
+      ["Screen genetics", "Cornell lists Dutch benchmarks of 45 cm and 23 forcing days for Ad Rem, a Darwin hybrid, versus 35 cm and 25 days for Angelique, a double late. Both list 17 cold weeks. Cornell warns US sites may need another one to three weeks for length. A common 40 cm cut specification can eliminate an otherwise attractive variety."],
+      ["Plan backward", "For a separate illustrative cultivar needing 16 cold weeks and four greenhouse weeks, target harvest February 12, 2027. Start dry cooling September 25, 2026, place in rooting trays December 25 and move to finishing January 15. The final three rooting weeks count toward the 16. Cover holiday staffing."],
+      ["Inspect receipts", "Record bulb circumference grade, quantity, supplier lot, transit logger history and credited cold weeks. Sample for damage, inconsistent size and premature sprouting. Hold questionable lots for the grower. Keep dry bulb storage physically separate from finished flowers."],
+      ["Release inventory", "Trial each source and cultivar across several planting dates. Compare days to color, stem length after trimming, usable percentage, breakage during picking and opening in the customer’s vase. Reserve event quantities against the lower range of observed saleable harvest. Keep a dated supplier backup and customer-approved alternatives."]
+    ],
+    "refs": [
+      ["Bloomia FY2026", "https://www.sec.gov/Archives/edgar/data/875355/000110465926109274/tulp-20260630x10k.htm"],
+      ["Cornell Ad Rem", "https://www.hort.cornell.edu/bulb/forcing/cut_tulips/adrem.html"],
+      ["Cornell Angelique", "https://www.hort.cornell.edu/bulb/forcing/cut_tulips/angelique.html"],
+      ["Berbee forcing", "https://www.berbeeus.com/information-station"],
+      ["HDC handling", "https://projectblue.blob.core.windows.net/media/Default/Horticulture/Publications/04_06%20Guidelines%20for%20the%20post-harvest%20handling%20of%20cut%20tulips.pdf#page=2"]
+    ]
+  },
+  {
+    "title": "From pin tray to flowering bench",
+    "intro": "The planting machine runs for hours. The crop occupies space for weeks. Size rooting and finishing separately against overlapping batches, including the slowest cultivar and peak season.",
+    "body": [
+      ["Reconcile the crop", "2,355,100 annual sales at 80% sell-through require 2,943,875 qualified stems. Assuming 90% of bulbs qualify gives 3.271 million planted bulbs. At 72 bulbs per 600 × 400 mm tray, schedule 45,431 tray starts annually, averaging 124.5 daily. Berbee cites up to 80. Check actual bulb size and foliage clearance."],
+      ["Planting station", "Havatec’s Falcon feeds bulbs onto rotating inspection cups, identifies orientation, checks the target position and sets bulbs upright. One 5,000 bulb/hour unit operating at an assumed 70% effective rate needs 935 hours annually. Across 300 planting shifts, that averages 3.1 hours per shift. Keep a manual bypass."],
+      ["Dark rooting", "Model 21 days at approximately 5°C under low light. Maintain level trays with water initially touching the bulb base. Monitor water level, temperature, aeration and conductivity. Capture overflow separately. At 21 days, 2,614 trays occupy 627 m² of tray surface. Four weeks would require 3,486 positions."],
+      ["Forcing house", "Model 28 days in ventilated 18–20°C conditions, then refine by cultivar. Average occupancy is 3,486 trays across 837 m² of tray surface. A nominal 2.4 × 4 m usable bench carries 40 trays, requiring 88 benches before buffers. Add frame clearances, transfer lanes and worker access."],
+      ["Peak handling", "A sustained doubling requires roughly 6,971 finishing positions. Use the remaining space in the original 3,463 m² allocation for rooting, peaks or another crop after checking the layout. Logiqs installed a two-level bench system with automated tracks and a double-platform lift at Pronk. Require wet-load, levelness and stalled-lift tests."]
+    ],
+    "refs": [
+      ["Cornell hydroponics", "https://hort.cornell.edu/bulb/trade_articles/Tulip%20hydroponics%20%28WEB%29%20%282%29.pdf#page=1"],
+      ["Berbee forcing", "https://www.berbeeus.com/information-station"],
+      ["Maryland trays", "https://extension.umd.edu/resource/production-tulips-cut-flowers"],
+      ["Havatec Falcon", "https://www.havatec.com/en/machines/falcon-bulb-planting-robot"],
+      ["Logiqs Pronk", "https://www.logiqs.nl/en/pronk-tulips/"]
+    ]
+  },
+  {
+    "title": "Harvest, grade and recover the trays",
+    "intro": "Automated extraction works best when the tray ripens together. Measure missed stems, torn leaves, late buds and loss of length before accepting a machine rate.",
+    "body": [
+      ["Harvest gate", "UMass recommends fully colored, closed buds. Route uneven trays to selective hand picking. On ready trays, the Bercomex Tulip Picker grips stems softly and transfers them to a belt. Its published function is emptying trays. Require a trial before relying on individual maturity selection."],
+      ["Two line options", "The Bercomex Furora Compact uses X-rays to locate buds through leaves and grades length, diameter and curvature before cutting and bunching. Its 18,000 stems/hour ceiling implies only 234 hours annually at 70% efficiency for 2.944 million good stems. Include rejects, stoppages and changeovers in a timed test."],
+      ["Simpler alternative", "Havatec’s debulber separates stems on suspended strings before removing bulbs. Its Quality Buncher accepts manually aligned stems and handles up to 10,000 per hour. Request an outlet for graded loose stems. Binding and reopening bunches for mixed gifts creates avoidable handling."],
+      ["Prepare for delivery", "Segregate bulb waste. Align the heads, trim and hydrate upright in clean, cold water for at least 30 minutes. UMass recommends prompt cooling to 33–35°F. Track product temperature and verify how much tulips elongate relative to the other flowers."],
+      ["Tray return", "Wesselman’s Limex T1802 uses pre-rinse, high-flow wash, blow-off and final disinfection. At 700 trays/hour, our annual volume occupies just 65 rated hours. Price a shared washer and validate cleanliness between crops."],
+      ["Grow or buy", "Buying at $0.95 with 12% loss costs $1.08 per sold stem. The prior $0.67 crop-input allowance per qualifying stem becomes $0.84 sold, leaving only $0.24 for labor, power, equipment and transfers. Rebid delivered bulbs and finished stems by season."]
+    ],
+    "refs": [
+      ["Tulip Picker", "https://bercomex.com/en/solutions/picking/tulip-picker/"],
+      ["Furora Compact", "https://bercomex.com/en/solutions/automatic-bunching/furora-compact/"],
+      ["Havatec debulber", "https://www.havatec.com/en/machines/havatec-debulber"],
+      ["Quality Buncher", "https://www.havatec.com/en/machines/bunching-machine-for-tulips"],
+      ["UMass postharvest", "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/postharvest-handling-tips-for-some-spring-flowering-bulbs"],
+      ["Limex wash line", "https://www.limex.nl/en/our-clients/limex-crate-washers-at-wesselman-flowers/"]
+    ]
+  }
+]

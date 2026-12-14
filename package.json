@@ -1,0 +1,27 @@
+{
+  "name": "fluer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Model the cost, quality and 24-hour delivery of a $50 NYC bouquet.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "npm run build && node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node scripts/tasks.mjs test",
+    "export:models": "node scripts/tasks.mjs geometry",
+    "export:data": "node scripts/tasks.mjs data",
+    "verify": "npm test && npm run export:data && npm run export:models"
+  },
+  "dependencies": {
+    "lucide": "0.539.0",
+    "three": "0.179.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "jsdom": "26.1.0"
+  }
+}

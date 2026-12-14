@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Harvest intake and precision grading",
+    "intro": "The grading hall handles more stems than customers buy. At 80% sell-through, 8.261 million sales require 10.326 million qualifying stems before any grading rejects. Keep field losses, grade rejects and unsold inventory separate.",
+    "body": [
+      ["Receiving gate", "Scan each harvest lot and sample stem length, straightness, opening stage, head size, damage and temperature. Select the rose harvest stage by cultivar and delivery date. Very tight buds may fail to open. Route crushed stems, suspicious spots and mixed lots to a staffed inspection bench."],
+      ["Rose sorter", "Bercomex rates its Rosematic at up to 9,000 stems per hour and 24 selections. Two color cameras measure dimensions and two infrared cameras assess bud color. The line trims stems and routes them to bunching stations. Verify the optional ultraviolet inspection against human grading and subsequent vase performance."],
+      ["Space allowance", "A used Aweta TRS-6 provides a separate scale reference. Its 10.25 × 2.15 × 1.75 m sorter has six binding stations measuring 1.50 × 1.17 × 2.17 m each, plus a 6.30 m feed conveyor. Obtain certified drawings for the selected machine. The six outlets in the cutaway illustrate sorting logic."],
+      ["Utilization", "The proposed rose block averages 6,755 qualifying stems daily. At an assumed 65% of Rosematic nameplate, that takes only 1.15 machine hours before rejects and setup. Time manual grading and shared equipment first. At 21,040 gift roses on a peak day, the same machine requires 3.6 hours for gifts alone."],
+      ["Conditioning", "Keep buckets clean, remove submerged foliage and prevent stem crushing. Recut dehydrated stems as required by species. Check solution identity and water quality. Keep bulky hydrangeas and branching lisianthus on a low-pressure bench until trials demonstrate acceptable damage rates. Save matched samples from each method for comparison."]
+    ],
+    "refs": [
+      ["Rosematic", "https://bercomex.com/en/solutions/automatic-bunching/rosematic/"],
+      ["Aweta dimensions", "https://www.duijndam-machines.com/en/machines/269336/aweta-rosegrader-with-sealer-and-compressor/"],
+      ["UMass handling", "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/harvesting-handling-cut-flowers"],
+      ["UC Davis roses", "https://postharvest.ucdavis.edu/produce-facts-sheets/roses-spray-rose-sweetheart-rose"],
+      ["Hydrangeas", "https://floralife.com/flowers/hydrangea/"]
+    ]
+  },
+  {
+    "title": "Cooling, holding and vase performance",
+    "intro": "Release a lot using measured flower temperature and condition. A cold room display tells us the air temperature. Dense cartons and water-filled buckets can take very different times to cool.",
+    "body": [
+      ["Pull-down test", "The UC handling manual reports rose cartons reaching seven-eighths cooling in 34 minutes at 140 cubic feet per minute per box and 0.5 inches of water static pressure. Keep 5–8 cm clear at each end of vented cartons. Verify pressure, airflow and temperatures at the slowest positions under full load."],
+      ["Release rule", "After three cooling half-times, flowers entering at 21°C in 1°C air would still be at 3.5°C. A 2°C target takes about 4.32 half-times. Measure the actual cooling curve separately for wet carts. Block loading when a lot misses its release specification."],
+      ["Near freezing", "Hold dry roses and lisianthus at 0–1°C, keeping lisianthus upright to reduce bending. Wet roses can use 0.6–2°C. For short dry peony storage, NC State trials favored 33°F, about 0.6°C, for bud quality. Guard against local freezing at evaporators."],
+      ["Wet and specialty", "HDC illustrates 2–5°C for short tulip handling. Support stems upright and test elongation in mixed designs. Sleeve hydrangeas individually after hydration and use 1–3°C. Route chilling-sensitive anthuriums separately at about 13°C. Store temperate flowers at 90–95% relative humidity with dry petals. Avoid condensation and ripening fruit."],
+      ["Matched vase trials", "Blind the local and purchased samples by cultivar, grade and opening stage. Use VBN consumer conditions of 20 ± 1°C, 60 ± 10% relative humidity and 12 hours of light at about 1,000 lux daily. Score opening, bent neck, wilting, petal damage and whole-bouquet acceptability daily. Report median and bottom-decile display days across independent harvests."]
+    ],
+    "refs": [
+      ["UC cooling", "https://ucanr.edu/datastoreFiles/234-1373.pdf#page=15"],
+      ["GCCF storage", "https://www.gcca.org/wp-content/uploads/2024/07/Floral-and-Nursery-Stock-2024.pdf"],
+      ["USDA lisianthus", "https://www.ars.usda.gov/arsuserfiles/oc/np/commercialstorage/commercialstorage.pdf#page=703"],
+      ["HDC tulips", "https://projectblue.blob.core.windows.net/media/Default/Horticulture/Publications/04_06%20Guidelines%20for%20the%20post-harvest%20handling%20of%20cut%20tulips.pdf#page=4"],
+      ["Peony trials", "https://cutflowers.ces.ncsu.edu/wp-content/uploads/2019/12/Peony-Postharvest-Handling-Nathan-Jahnke.pdf?fwd=no#page=30"],
+      ["VBN vase tests", "https://www.vbn.nl/wp-content/uploads/VBN-standard-sales-simulation-for-cut-flowers.pdf#page=2"]
+    ]
+  },
+  {
+    "title": "The bucket loop and refrigerated shuttle",
+    "intro": "The hub needs roughly 48 cartloads on an average day and 194 on a sixfold gift day. This estimates inbound loose stems. Finished bouquets, rejected flowers and returning empties require additional capacity.",
+    "body": [
+      ["Cart assumption", "Container Centralen specifies a 1.350 × 0.565 × 1.900 m trolley with 60 kg distributed per shelf and 450 kg overall. Assume eight 220 mm buckets on each of two levels and 30 slim stems per bucket. That gives 480 stems per trolley. Validate loaded weight, head clearance, stability and actual crop mix."],
+      ["Peak volume", "Average sales are 22,633 stems daily. A stress day combining 5,260 gifts of 16 stems with 8,605 other stems needs 92,765 stems or 3,093 buckets before rounding by variety. This exceeds four average sales days. Reserve crops in advance and contract backup supply for misses."],
+      ["Staging", "At an assumed 2.4 m² per trolley including circulation, a full peak day occupies 466 m². Four timed waves of 49 carts reduce simultaneous demand to about 118 m² if receiving clears each wave. Simulate a late shuttle overlapping the next arrival."],
+      ["Wash and fill", "Havatec’s Aquamatic accepts 160–310 mm buckets and fills up to 700 per hour. Limex offers washers ranging from 200 to 4,000 per hour. At 70% effective speed, peak filling takes 6.3 hours and a 500-per-hour washer needs 8.8 hours. Isolate dirty returns from clean storage."],
+      ["Delivery release", "Precool the vehicle and product separately. Evaluate Carrier’s Supra S10 MT for segregated temperatures. Verify pallet or trolley fit, payload and cooling recovery after door openings. Scan the earliest expiring acceptable lot first. Test a sealed FloraLife hydration wrap for final delivery and check leakage, tilt damage and vase performance after a failed stop."]
+    ],
+    "refs": [
+      ["CC trolley", "https://container-centralen.com/faq/cc-container/"],
+      ["Aquamatic", "https://www.havatec.com/en/machines/aquamatic-bucketfiller"],
+      ["Limex washers", "https://www.limex.nl/en/machines/bucket-washers/"],
+      ["Carrier S10 MT", "https://www.carrier.com/us/en/cold-chain/truck-trailer/truck/supra-s10-mt/technical-specifications/"],
+      ["Hydration wrap", "https://floralife.com/product/floralife-bouquet-wrap/"]
+    ]
+  }
+]

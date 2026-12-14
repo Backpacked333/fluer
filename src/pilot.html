@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102e24" />
+    <title>Fluer · Pilot worksheet</title>
+    <link rel="stylesheet" href="./pilot.css" />
+    <script type="module" src="./pilot.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav><a href="./index.html">← Fluer simulator</a><span>NYC &nbsp; / &nbsp; FIELD STUDY</span></nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">Fluer &nbsp; / &nbsp; $50 delivered</p>
+          <h1>Pilot worksheet</h1>
+          <p>
+            Can one bouquet clear the same tests in a regular week and a holiday rush? Compare two closed
+            periods for the same design and delivery zone.
+          </p>
+        </div>
+        <div class="actions">
+          <button id="load">Load example</button><button id="reset">Clear</button>
+          <button id="read">Import JSON</button><button id="save">Export JSON ↓</button>
+          <input type="file" id="file" accept="application/json,.json" hidden />
+        </div>
+      </section>
+      <div class="local">
+        <b id="origin"></b>
+        <p>
+          Aggregate counts only. Nothing is sent or auto-saved. Export before leaving. Blank means
+          unknown. Enter 0 for a measured zero.
+        </p>
+      </div>
+      <div role="status" id="status"></div>
+      <div class="layout">
+        <div>
+          <a href="#results" class="jump">View scorecard ↓</a>
+          <div id="inputs"></div>
+        </div>
+        <aside id="results">
+          <div class="headline">
+            <p class="eyebrow">Across both periods</p>
+            <h2 id="score"></h2>
+            <p id="outcome"></p>
+          </div>
+          <div class="results">
+            <h2>Scorecard</h2>
+            <div id="gates"></div>
+          </div>
+          <div class="results">
+            <h2>Operating results</h2>
+            <div id="metrics"></div>
+            <p class="small">
+              Margin uses sales after refunds and credits. Profit per paid order includes unserved paid
+              orders. Negative earnings stay in the total.
+            </p>
+          </div>
+          <a class="jump" href="#inputs">Back to inputs ↑</a>
+        </aside>
+      </div>
+      <footer>
+        Fluer · NYC pilot &nbsp; / &nbsp; Results apply only to the two periods entered. Validate every
+        season before claiming year-round availability.
+      </footer>
+    </main>
+    <noscript>This worksheet needs JavaScript enabled.</noscript>
+  </body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flower facility economics • US Northeast</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:#183d32;background:#f8f7f1;font-variant-numeric:tabular-nums}header{background:#153d30;color:white;padding:26px 0}.frame,main,footer{margin:auto;width:min(1100px,92%)}.frame,.row{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}.eyebrow{font-size:11px;font-weight:bold;color:#daeda9;letter-spacing:2px}h1,h2,h3,p{margin:0}h1,h2{font:normal 37px/1.15 Georgia,serif;letter-spacing:-1px;margin-top:7px}h2{font-size:24px;letter-spacing:-.4px;margin:0 0 11px}h3{font-size:16px}button,input,select{font:inherit;border:1px solid #a8baa9;border-radius:5px;padding:8px 10px;background:#fcfdf8;color:#183d32;cursor:pointer}button:focus-visible,select:focus,input:focus{outline:2px solid #aa623f;outline-offset:2px}button{font-size:13px;font-weight:bold}button:hover,button.green{background:#deedb2}input,select{display:block;width:100%;color:#124869;font-weight:600;font-size:16px;cursor:auto;margin-top:4px}input:invalid{background:#f9e8de;outline:1px solid #92351f}label{font-size:13px;font-weight:bold;min-width:0;display:flex;flex-direction:column;justify-content:space-between}.content{display:grid;grid-template-columns:340px minmax(0,1fr);gap:28px;align-items:start}main{padding:20px 0}.starter{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}.box{background:#fff;padding:19px;border-radius:7px;border:1px solid #d6ded3}.inputs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.span{grid-column:1/-1}p{color:#516458;max-width:890px}small,.hint{font-size:13px;line-height:1.45;color:#516458;display:block;margin:10px 0 3px}details{border-top:1px solid #d2dbd0;padding:14px 0 0;margin:15px 0 0}summary{cursor:pointer;font-weight:bold}details[open]>summary{margin-bottom:10px}table{border-collapse:collapse;width:100%;table-layout:fixed}td,th{text-align:right;padding:8px 7px;border-bottom:1px solid #d8ded3;font-size:14px;vertical-align:middle;overflow-wrap:anywhere}td:first-child,th:first-child{text-align:left;width:46%}th{font-size:12px;color:#fff;background:#285441;font-weight:600}.total td{background:#e6efdf;font-weight:bold}.warn{color:#8e3d24}.notice{background:#f7e8dc;color:#6d3626;padding:14px;border-radius:5px;font-size:14px;margin-top:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}.side{color:#fff;background:#164634;padding:17px 18px;border-radius:6px}.side+.side{background:#344754}.side p{font-size:13px;color:#e8eee5;margin-top:6px}.side strong{display:block;font:normal 39px/1.2 Georgia,serif;margin:7px 0;color:#e3efac}.side span{font-size:11px;text-transform:uppercase;font-weight:bold;letter-spacing:1.3px}#results{min-width:0}.blurb{margin:18px 0}.rail{display:flex;height:16px;overflow:hidden;border-radius:3px;margin:7px 0}.rail span{display:block}footer{border-top:1px solid #d2dbd0;padding:18px 0 30px;font-size:13px;color:#52665c}#error{padding:12px;color:#903916;background:#ffebe1;margin-bottom:16px}.note{padding:12px 0;color:#4f6154;font-size:13px}a{color:inherit}
+@media(max-width:830px){.content{grid-template-columns:1fr;gap:20px}.box{padding:14px}.side{padding:12px}.side strong{font-size:28px}.pair{gap:8px}h1{font-size:32px}h2{font-size:22px}td,th{font-size:12px;padding:8px 4px}th:first-child,td:first-child{width:42%}.side p{font-size:12px}.side span{font-size:10px}.starter{gap:6px}button{padding:7px 9px}header{padding:16px 0}#inputs{order:2}#results{order:1}.jump{display:inline}}@media(min-width:831px){.jump{display:none}}
+@media print{body{background:white;color:#122d22}.frame,main{width:100%}header{background:white;color:#122d22;padding:0}h1{font-size:25px}header .eyebrow{color:#122d22}.starter,button,.jump,footer{display:none}.content{display:block}.side,.side+.side,.side p,.side strong,th{color:#122d22;background:#f2f6ed}.side strong{font-size:20px}#inputs{break-after:page}details,.box table{break-inside:avoid}input,select{padding:2px;margin-top:0}td,th,.hint,small{font-size:11px;padding:3px}.inputs{grid-template-columns:repeat(4,1fr)}}
+</style></head><body>
+<header><div class="frame"><div><div class="eyebrow">US NORTHEAST &nbsp; / &nbsp; COST MODEL &nbsp; • &nbsp; DEC 2026</div><h1>The flower factory</h1></div><div class="row"><button id="reset">Base case</button><button id="save" class="green">Export CSV ↓</button></div></div></header>
+<main><p>Test the all-in cost of growing, harvesting, grading, assembling and packing flowers at one site. The two plants ship identical bouquets. The first case automates routine handling from crop to box. The second retains operators for feeding and exceptions. All estimates are in USD at the factory door.</p>
+<div class="starter" id="presets"></div><div id="error" role="status" hidden>Complete all inputs using values in the stated range. Outputs pause until all fields are valid.</div>
+<div class="content"><aside class="box" id="inputs"><div class="row"><h2>Design assumptions</h2><a class="jump" href="#results">View results ↑</a></div>
+<div class="inputs" id="core"><label class="span">Bouquet mix<select id="mode" aria-label="Bouquet mix"><option value="0">12 stems • original mix</option><option value="1">12 stems • no eucalyptus</option><option value="2">12 roses</option></select></label><label class="span">Annual sales at 90% load<select id="size" aria-label="Design size"><option value="0.25">250,000 bouquets</option><option value="1" selected>1 million bouquets</option><option value="2">2 million bouquets</option><option value="5">5 million bouquets</option></select></label></div>
+<small>Load changes sales while the plant keeps operating. Grade yield resizes the growing rooms for the same sales target. The standard mix uses 4 roses, 3 carnations, 2 alstroemeria, 2 eucalyptus and 1 lisianthus. The foliage-free design replaces the eucalyptus with 2 alstroemeria.</small>
+<details open><summary>Automatic production</summary><div class="inputs" id="bots"></div><small>The top case automates routine handling. Extra machines and staffing are entered for the 1M reference design. Crop rooms scale with growing area, farm staffing with area to the power 0.9, and packing with design volume. Development is paid once. All extra hardware includes installation. Change these figures directly to vary this part of the budget.</small></details><details open><summary>Shared costs and supervised staffing</summary><div class="inputs" id="finance"></div><small>Build cost multiplier covers the supervised plant’s non-land assets and ramp. Staffing (%) affects only the supervised comparison. Annual pay applies to both. Annual capital recovery uses a blended life. The land and working capital earn only the specified return.</small></details>
+<details><summary>Light, heat and crop grade</summary><div class="inputs" id="bio"></div><small>LED intensity scales light input only. Yield stays constant unless changed above. The harvest-grade assumption for eucalyptus is unusually uncertain. Light capture is 85%.</small></details>
+<div class="note">The top-row presets reset other settings. To keep manual edits, change one field at a time. Export a snapshot before closing this file.</div>
+<a class="jump" href="#results">Back to results ↑</a></aside>
+<div id="results" aria-live="polite"></div></div></main>
+<footer>Concept estimates, not bids. See the accompanying facility brief for cost bases, published comparisons and constraints. No live data feeds. This file calculates locally and stores no edits.</footer>
+<script>
+const defaultPlan={size:1,mode:0,util:90,grade:100,fallout:5,power:10.76,lab:70,capital:100,cost:10,age:15,pack:1.25,green:80,eff:3.2,heat:10,lit:100,climate:55,crew:100}
+const crops=['Mondial rose','Carnation','Alstroemeria','Eucalyptus','Lisianthus']
+const configurations=[[4,3,2,2,1],[4,3,4,0,1],[12,0,0,0,0]]
+function calc(v,vertical){
+ const s=v.size, util=v.util/100, out=s*1e6*util/.9, count=configurations[v.mode], yields=[250,160,200,v.green,350].map(y=>y*v.grade/100)
+ const a=yields.map((y,k)=>1e6*s*count[k]/(.9*(1-v.fallout/100)*y)), sum=arr=>arr.reduce((x,y)=>x+y,0), A=sum(a), rel=A/85000
+ const t=vertical?1:0,vol=s**.75,regional=rel**.80, cap=v.capital/100
+ const land=(t?1.5:2.5)*regional, site= (t?6:3.4)*regional*cap
+ const build=[t?190:195,t?220:70,t?145:90,t?220:80,t?110:55].map(c=>c*A/1e6*cap)
+ const tech=(t?10:6.5)*rel*cap,systems=(t?2.2:1.6)*rel**.65*cap
+ const cold=4.5*vol*cap, line=3.5*s*cap
+ const raw=site+sum(build)+tech+systems+cold+line, soft=raw*(t?.28:.22), construction=raw+soft+land
+ const carry=.08*(construction-land), start=(t?6.5:4)*(.5*regional+.5*vol)*cap
+ const dli=t?[22,20,18,20,22]:[9,6,5,4,10], light=sum(a.map((ar,j)=>ar*dli[j]*365/(3.6*v.eff*.85)))*v.lit/100/1e6
+ const growKwh=light+(t?light*v.climate/100:A*55/1e6), packKwh=.85*s,gwh=packKwh+growKwh
+ const kwh=growKwh*v.power/100, gas=t?0:A*27*.0353147*v.heat/1e6
+ const sup=sum(a.map((ar,j)=>ar*[15,21,14,13,48][j]))/1e6
+ const gf=((t?49:56)*rel**.90)*v.crew/100,pf=19*s*v.crew/100
+ const staff=gf*v.lab/1000,maint=(raw-cold-line)*.022,over=.012*(construction-land)*(raw-cold-line)/raw
+ const pmat=out*v.pack/1e6, plab=pf*v.lab/1000,extra=packKwh*v.power/100+(cold+line)*(.022+.012*(1+soft/raw))
+ const prod=kwh+gas+sup+staff+maint+over,packops=pmat+plab+extra,opex=prod+packops
+ const wc=.25*opex,fund=construction+carry+start+wc
+ const r=v.cost/100,crf=r===0?1/v.age:r/(1-(1+r)**(-v.age)), charge=crf*(construction-land+carry+start)+r*(land+wc)
+ const gc=charge*(raw-line-cold)/raw
+ const cashStem=prod*1e6/(out*12), fullStem=(prod+gc)*1e6/(out*12), cash=opex*1e6/out, full=(opex+charge)*1e6/out
+ const cropCash=a.map((ar,j)=>count[j]?((staff+maint+over+gas)*1e6/A+[15,21,14,13,48][j]+(dli[j]*365*v.lit/100/(3.6*v.eff*.85)*(t?1+v.climate/100:1)+(t?0:55))*v.power/100)*ar/(out*count[j]):0)
+ const costCrop=cropCash.map((x,j)=>count[j]?x+gc*a[j]/A*1e6/(out*count[j]):0)
+ return {s,out,count,yields,a,A,rel,land,site,build,tech,systems,cold,line,raw,soft,construction,carry,start,dli,light,growKwh,packKwh,gwh,kwh,gas,sup,gf,pf,staff,maint,over,pmat,plab,extra,prod,packops,opex,wc,fund,charge,gc,cashStem,fullStem,cash,full,cropCash,costCrop}
+}
+const cases={base:{},up:{grade:115,util:95,power:8,capital:80,crew:85},down:{grade:80,util:75,power:15.2,capital:125,crew:125},low:{util:60},nj:{power:15.2},cheap:{power:5},rose:{mode:2},nogreen:{mode:1},small:{size:.25},big:{size:5},slim:{green:50},better:{green:140},zero:{power:0},labor:{crew:150},buildlo:{capital:75},buildhi:{capital:140},nolabor:{crew:0},eff:{eff:4},full:{util:100}}
+Object.assign(defaultPlan,{farmBot:10,packBot:5,dev:5,botLife:7,farmF:22,packF:8})
+function automated(v,x){
+ // Incremental machine cells are priced installed, including integration / contingency.
+ const f=x.rel**.90, s=x.s, r=v.cost/100, life=v.botLife
+ const ag=v.farmBot*x.rel, ap=v.packBot*s, dev=v.dev
+ const outM=x.out/1e6, ann=r===0?1/life:r/(1-(1+r)**(-life))
+ const farmF=v.farmF*f,packF=v.packF*s
+ const elG=.50*x.rel,elP=.25*s,extraEnergy=(elG+elP)*v.power/100
+ const dG=farmF*v.lab/1000-x.staff+ag*.05+elG*v.power/100
+ const dP=packF*v.lab/1000-x.plab+ap*.05+elP*v.power/100
+ const dWC=.25*(dG+dP)
+ const gc=(ag*1.08+dev*2/3)*ann+.25*dG*r,pc=(ap*1.08+dev/3)*ann+.25*dP*r
+ const opex=x.opex+dG+dP, charge=x.charge+gc+pc,full=(opex+charge)/outM
+ return {ag,ap,dev,farmF,packF,extraEnergy,dG,dP,dWC,extraCap:(ag+ap)*1.08+dev,opex,charge,full,construction:x.construction+ag+ap,fund:x.fund+(ag+ap)*1.08+dev+dWC,cash:opex/outM,fullStem:x.fullStem+(dG+gc)/(12*outM),cashStem:x.cashStem+dG/(12*outM),assembly:(x.packops+dP+pc+x.charge-x.gc)/outM,added:full-x.full,price:(full+7.30)/.941,
+ breakCap:(((x.staff+x.plab-(farmF+packF)*v.lab/1000-extraEnergy)*(1+.25*r)-ann*dev)/(1.08*ann+.05*(1+.25*r))),
+ gwh:x.gwh+elG+elP}
+}
+const get=id=>document.getElementById(id), usd=(n,dp=2)=>n.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:dp,maximumFractionDigits:dp}), num=(n,d=0)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}), mm=n=>usd(n,2)+'M';
+let expData=[];
+const inputs={bots:[['farmBot','Extra farm ($M)',0,100],['packBot','Extra pack ($M)',0,100],['dev','Engineering ($M)',0,100],['botLife','Robot life (yrs)',3,25],['farmF','Farm FTE',0,200],['packF','Pack FTE',0,150]],core:[['util','Load (%)',30,100],['power','Power (¢/kWh)',0,50],['grade','Grade yield (%)',50,160],['fallout','Packing loss (%)',0,30]],finance:[['capital','Build cost (%)',40,200],['cost','Capital rate (%)',0,30],['age','Life (years)',5,40],['pack','Materials ($/unit)',0,15],['crew','Staffing (%)',0,250],['lab','Pay ($k / FTE)',25,250]],bio:[['green','Eucalyptus / m²',20,300],['eff','LED (µmol/J)',1.5,5],['heat','Gas ($/Mcf)',0,50],['lit','Light input (%)',50,160],['climate','Indoor HVAC + auxiliaries (% of light power)',15,125]]};
+for(const [block,items] of Object.entries(inputs))get(block).insertAdjacentHTML('beforeend',items.map(([key,lab,lo,hi])=>'<label class="'+(key==='climate'?'span':'')+'">'+lab+'<input type="number" min="'+lo+'" max="'+hi+'" title="'+lo+' to '+hi+'" step="any" id="'+key+'" required></label>').join(''));
+function choose(key){let v={...defaultPlan,...cases[key]};for(const k of Object.keys(v))get(k).value=v[k];update()}
+const buttons={base:'Base mix',nogreen:'No eucalyptus',rose:'12 roses',big:'5M / year',nj:'NJ power',low:'60% load',up:'Favorable',down:'Adverse',nolabor:'Zero-payroll test'};
+get('presets').innerHTML='<a class="jump" href="#inputs">Edit inputs ↓</a>'+Object.entries(buttons).map(([k,l])=>'<button data-key="'+k+'">'+l+'</button>').join('');
+document.querySelectorAll('[data-key]').forEach(e=>e.onclick=()=>choose(e.dataset.key));get('reset').onclick=()=>choose('base');
+function panel(k,isStack){
+ return '<div class="side"><span>'+(isStack?'3 tiers • all LED':'Glass • sun + LED')+'</span><strong>'+usd(k.full)+'</strong>Full cost / bouquet<p>'+usd(k.cash)+' cash per bouquet<br>'+mm(k.fund)+' total funding</p></div>'
+}
+function update(){
+ const bad=Array.from(document.querySelectorAll('input')).some(e=>!e.validity.valid);get('save').disabled=bad;get('error').hidden=!bad;
+ if(bad){get('results').innerHTML='<a href="#inputs">Review inputs</a>';return}
+ const v={};for(const k of Object.keys(defaultPlan))v[k]=Number(get(k).value);
+ let a=calc(v,0),b=calc(v,1);expData=[['Input','Value'],['Bouquet',get('mode').selectedOptions[0].text],['Sales at 90% load',v.size*1e6],...Object.values(inputs).flat().map(([k,n])=>[n,v[k]]),['']];
+ function table(name,items){
+ let head=[name,'Glasshouse','Stacked'];expData.push(head);return '<table><thead><tr>'+head.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+items.map(([n,f,format=mm])=>{let vals=[a,b].map(f),lab=n.replace(/^\*/,'');expData.push([lab,...vals.map(format)]);return '<tr class="'+(n.startsWith('*')?'total':'')+'"><td>'+lab+'</td>'+vals.map(t=>'<td>'+format(t)+'</td>').join('')+'</tr>'}).join('')+'</tbody></table>'
+ }
+ let baseA=a,baseB=b;
+ a=automated(v,baseA);b=automated(v,baseB);
+ let h='<h2>Automated from harvest to box</h2><div class="pair">'+panel(a,false)+panel(b,true)+'</div>';
+ h+=table('Automatic production',[['Annual bouquets',x=>x===a?num(baseA.out):num(baseB.out),x=>x],['Staff for oversight and exceptions',x=>x.farmF+x.packF,x=>num(x,1)],['Extra installed machines',x=>x.ag+x.ap],['Development',x=>x.dev],['*Built facility with land',x=>x.construction],['*Total funding',x=>x.fund],['Annual electricity, GWh',x=>x.gwh,x=>num(x,2)],['Annual cash expense',x=>x.opex],['Annual capital cost',x=>x.charge],['Usable stem, cash',x=>x.cashStem,x=>usd(x)],['Usable stem, full',x=>x.fullStem,x=>usd(x)],['Assemble & pack, full',x=>x.assembly,x=>usd(x)],['Bouquet, cash',x=>x.cash,x=>usd(x)],['*Bouquet, full',x=>x.full,x=>usd(x)],['Price for 20% margin¹',x=>x.full/.8,x=>usd(x)],['Cost change vs. supervised',x=>x.added,x=>usd(x)],['Extra machine budget at parity',x=>x.breakCap,x=>x<0?'None':mm(x)]]);
+ h+='<div class="notice">This is a design target. End-to-end performance and supplier pricing remain unproven. Extra machines carry 8% construction interest and 5% annual upkeep. Additional energy is 0.75 GWh at the reference size. Parity is the most you could pay for installed extra machines to match the supervised cost at the development budget entered above. A negative result is shown as “None”.</div>';
+ a=baseA;b=baseB;
+ h+='<h2 style="margin-top:25px">Supervised production</h2><div class="pair">'+panel(a,false)+panel(b,true)+'</div>';
+ h+=table('Supervised production',[['Annual bouquets',x=>x.out,x=>num(x)],['Usable stem, cash',x=>x.cashStem,x=>usd(x)],['Usable stem, full',x=>x.fullStem,x=>usd(x)],['Assemble & pack, full',x=>x.full-12*x.fullStem,x=>usd(x)],['*Bouquet, full',x=>x.full,x=>usd(x)],['Price for 20% margin¹',x=>x.full/.8,x=>usd(x)]]);
+ h+='<div class="note">¹ Net revenue retained at the factory door. Freight, retail costs, sales and customer acquisition come out of the selling price first. Stem costs include the effect of unsold production and packing loss.</div>';
+ h+='<div class="blurb"><h3>How much space does each crop take?</h3><div class="rail">'+a.a.map((n,j)=>'<span style="width:'+100*n/a.A+'%;background:'+['#215849','#af5f3e','#6c886f','#bea454','#817091'][j]+'"></span>').join('')+'</div><small>'+a.a.map((n,j)=>n?crops[j]+' '+num(n/a.A*100,1)+'%':'').filter(Boolean).join(' · ')+'</small></div>';
+ h+=table('Supervised, per stem',crops.map((c,j)=>[c+' × '+a.count[j],x=>x.costCrop[j],x=>usd(x)]).filter((z,j)=>a.count[j]));
+ h+='<div class="note">Light and growing consumables follow the crop. Other cultivation costs use growing area. This allocation is for comparison, not a quote for selling individual stems.</div>';
+ h+=table('Supervised facility',[['Land',x=>x.land],['Civil work & utilities',x=>x.site],...['Envelope & structure','Benches, racks, transfer','LED system','Climate control','Water, nutrients & nursery'].map((s,j)=>[s,x=>x.build[j]]),['Crop and harvest automation',x=>x.tech],['Integration & controls',x=>x.systems],['Cold rooms & loading',x=>x.cold],['Sort, tie, wrap & pack',x=>x.line],['Design & contingency',x=>x.soft],['*Built facility',x=>x.construction],['Construction financing',x=>x.carry],['Initial crop & ramp losses',x=>x.start],['Working capital',x=>x.wc],['*Total funding',x=>x.fund]]);
+ h+='<div class="note">Each design includes equipment to process and pack all its flowers on site. Other technologies, off-site grid work and startup losses beyond the allowances require separate bids.</div>';
+ h+=table('Supervised operations',[['Lighting, GWh',x=>x.light,x=>num(x,1)],['Electricity, GWh',x=>x.gwh,x=>num(x,1)],['Average power, MW',x=>x.gwh/8.76,x=>num(x,2)],['Growing area, m²',x=>x.A,x=>num(x)],['Grow-room footprint, m²',x=>x.A/(x===b?3:1),x=>num(x)],['Total FTE',x=>x.gf+x.pf,x=>num(x,1)],['All electricity & fuel',x=>x.gwh*v.power/100+x.gas],['All staff',x=>x.staff+x.plab],['Crops & consumables',x=>x.sup],['Repairs & site overhead',x=>x.raw*.022+(x.construction-x.land)*.012],['Packing materials',x=>x.pmat],['*Annual cash cost',x=>x.opex],['Annual capital charge',x=>x.charge],['*Annual economic cost',x=>x.charge+x.opex]]);
+ h+='<div class="notice">The base case assumes intensive automation with trained staff. A zero-payroll scenario is a mathematical lower bound on labor expense. It does not represent an available machine. Switching size or yield represents a new design, not retrofitting an existing plant.</div>';
+ get('results').innerHTML=h
+}
+get('inputs').addEventListener('input',update);get('inputs').addEventListener('change',update);get('save').onclick=()=>{update();let c=expData.map(r=>r.map(t=>'"'+String(t).replace(/"/g,'""')+'"').join(',')).join('\r\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+c],{type:'text/csv;charset=utf-8;'}));a.download='Flower-Facility-Scenario.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};choose('base');
+</script></body></html>

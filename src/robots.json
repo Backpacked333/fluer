@@ -1,0 +1,102 @@
+[
+  {
+    "title": "What a rose harvester must beat",
+    "intro": "Start with powered picking carts and one isolated robot trial. At the planned rose volume, direct picking labor places a surprisingly low ceiling on what a fleet can cost.",
+    "body": [
+      [
+        "Cart operation",
+        "A Dutch study describes substrate gutters 0.5–1 m above the floor, heating pipes as rails and an operator between two collection nets. Nets averaged 150 stems. Tag every net to its section, place it in a water buffer at the cross-aisle and reconcile counts at grading."
+      ],
+      [
+        "Physical envelope",
+        "The Berkvens BV0000055 cart measures 2.55 × 0.60 × 2.30 m. Van den Ende used 46 carts across eight hectares. Try six for the 1.07 ha rose block, then check rail gauge, turning clearance, peak staffing and charging."
+      ],
+      [
+        "Human baseline",
+        "One Wageningen validation measured 564 stems per person-hour. Budget 450 pending local trials. At 2,465,500 qualifying stems and zero pre-grade rejects, that requires 5,479 hours annually. At $78,000 loaded pay over 2,080 hours, the labor pool is $205,000 or 8.3¢ per rose."
+      ],
+      [
+        "Prototype evidence",
+        "A rail-guided prototype with a lift, articulated arm and depth camera reported 91.5% mean success across 20 trials at 10.8 seconds per rose. Missed grips, misalignment, incomplete cuts and damage occurred. Its mature-flower task needs fresh tests at commercial bud stages."
+      ],
+      [
+        "Investment ceiling",
+        "Treat 10.8 seconds as an attempt and allow 70% active time. That gives 214 successes per scheduled hour. A six-hour daily window across 365 days requires six units before peaks. Even eliminating all picking wages leaves just $171,000 per installed unit for five-year simple payback before service and supervision."
+      ],
+      [
+        "Decision trial",
+        "Randomize 100 targets in each combination of three cultivars, three maturity grades and three lighting conditions. Include occluded buds. Compare 2,700 decisions against expert selection. Track missed targets, retained stem length, next-day bruising, vase life and saleable stems per paid hour including recovery."
+      ]
+    ],
+    "refs": [
+      [
+        "Wageningen study",
+        "https://edepot.wur.nl/340384#page=57"
+      ],
+      [
+        "Cart dimensions",
+        "https://www.steenks-service.com/pipe-rail-trolleys/roses-harvesting-trolley/roses-harvest-trolley-BV0000055/"
+      ],
+      [
+        "Van den Ende",
+        "https://www.steenks-service.com/news/van-den-ende-rozen-chooses-roses-harvest-trolleys-at-steenks-service/"
+      ],
+      [
+        "Prototype trials",
+        "https://doi.org/10.1108/IR-04-2026-0198"
+      ]
+    ]
+  },
+  {
+    "title": "Four dry routes through the city hub",
+    "intro": "Use mobile robots for standardized dry loads. Keep wet flower carts and chilled inventory on their own paths. The four moving carriers illustrate candidate routes. A timed movement study determines how many robots to buy.",
+    "body": [
+      [
+        "Physical limits",
+        "MiR specifies an 800 × 580 × 300 mm base, 250 kg maximum payload and 2 m/s maximum speed for the MiR250. Include the carrier in the load budget. Its published operating range starts at 5°C with non-condensing humidity. Hand off outside the wet cooler."
+      ],
+      [
+        "Aisle geometry",
+        "The default robot needs 1.45 m of corridor width, a 1.50 m doorway and 3.0 m for passing. The three north–south strips and southern cross-aisle are 3 m wide. Reserve single occupancy until loaded turning paths and pedestrian separation are validated. Keep door swings and charging bays clear."
+      ],
+      [
+        "Fleet sizing",
+        "Assume 40 m round trips at 0.8 m/s plus 40 seconds for transfers. A 90-second cycle yields 28 trips per hour at 70% availability. A test demand of 70 moves per hour takes three pooled robots and a fourth for outages. Check queues by route before assuming capacity can be shared."
+      ],
+      [
+        "Load integrity",
+        "Scan the destination and load identity at both handoffs. Restrain cartons and use a tested fixture for delicate loads. Check stability with the tallest approved load. Send rejected transfers to a staffed exception position. Preserve a manual cart route."
+      ],
+      [
+        "Safe operation",
+        "Have the integrator document application risks against ANSI/A3 R15.08-2-2023. Validate pedestrian crossings, emergency stops, restart and energy isolation with qualified staff. Inspect wheels, sensors, fixtures and charging contacts each shift. Log downtime and keep a spare-parts schedule."
+      ],
+      [
+        "Proposed acceptance",
+        "Run 1,000 loaded missions including a blocked aisle, low charge and one unavailable vehicle. Require at least 995 unassisted completions, zero dropped loads, zero misroutes and no unsafe contact. Review every fault. Demonstrate 70 trips per hour across a representative peak window."
+      ]
+    ],
+    "refs": [
+      [
+        "MiR250 specifications",
+        "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
+      ],
+      [
+        "Fleet and carriers",
+        "https://mobile-industrial-robots.com/products/robots/mir250/"
+      ],
+      [
+        "A3 system standard",
+        "https://www.automate.org/robotics/robot-safety-standard-documents"
+      ],
+      [
+        "OSHA robotics",
+        "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+      ],
+      [
+        "OSHA warehouses",
+        "https://www.osha.gov/warehousing/hazards-solutions"
+      ]
+    ]
+  }
+]

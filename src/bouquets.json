@@ -1,0 +1,55 @@
+[
+  {
+    "title": "From four stem types to a spiral bouquet",
+    "intro": "Start with one repeatable 16-stem gift. Its appearance depends on head diameter, bloom stage, height and rotation. Confirm the silhouette with a physical sample before programming a machine.",
+    "body": [
+      ["Release the recipe", "Assign four roses, five tulips, four lisianthus and three supporting stems to a versioned order. Record approved color substitutions, graded lengths and bloom stages. Reject a short stem before it consumes a conveyor slot. Keep distinct harvest lots traceable even when they supply the same bouquet."],
+      ["Prepare by variety", "Havatec offers a prework line with stainless frame, blue belts, length reference, cutter and pin-belt leaf removal. Bercomex offers counterrotating rubber brushes for rose leaves and thorns. Inspect damage and vase life against hand-prepared controls before releasing each variety. Leave enough length for the final cut."],
+      ["Balance the feed", "Use three operators facing programmed pockets. In the model, station one supplies four roses and a filler, station two supplies five tulips and a filler, and station three supplies four lisianthus and a filler. Split these into nine placements of one or two stems. This sequence is a design hypothesis."],
+      ["Form the spiral", "A Havatec Twister accepts one to three flowers per feed position. A belt restrains stems for cutting. Offcuts travel sideways to a waste elevator. A central holder and eight or nine outer sections assemble the spiral. A pocket belt carries the bouquet through an adjustable rotating elastic binder."],
+      ["Constrain customization", "The advertised range is 10–35 stems depending on volume, 35–60 cm finished length and up to 10 cm of additional center height. Set 50 cm for the initial trial. Large hydrangeas, branching stems, unusual wrapping and unique event orders should go to a florist bench until tested."]
+    ],
+    "refs": [
+      ["Twister geometry", "https://www.havatec.com/en/machines/twister-bouquet-line"],
+      ["Prework line", "https://www.havatec.com/en/machines/preliminary-work-line-for-flowers"],
+      ["DuoFlor XL", "https://bercomex.com/en/solutions/defoliating/duoflor-xl/"],
+      ["Wicl-B binder", "https://www.havatec.com/en/machines/havatec-wicl-b"]
+    ]
+  },
+  {
+    "title": "Size the line around a staffed production run",
+    "intro": "Havatec published a two-line project in 2021 that processed 8,500 stems per hour in 21-stem bouquets. This gives a more useful starting point than the fastest isolated component.",
+    "body": [
+      ["Reference crew", "Two three-table Twisters shared one prework line, bucket filling and waste handling. Eleven workers covered preparation, table replenishment, six placement positions, two sleeving positions and one combined quality and bucket station. Premium cards, bespoke wrapping, cold-room replenishment and courier dispatch require separate labor measurements."],
+      ["Rate conversion", "Divide 8,500 by 21 and then by two. Each machine averaged roughly 202 bouquets per hour, one every 17.8 seconds at an equal split. A 16-stem recipe might reach 266 per hour if input stems alone constrain speed. Time the carousel and binder before budgeting that gain."],
+      ["Space reservation", "A 2022 resale listing describes a 17.1 m configuration with three 2 m diameter turntables and at least 1.25 m width per loading position. The 21 × 8 m demonstration bay includes handling space. Confirm machine envelopes, access, egress, cleaning and waste removal against a vendor general arrangement."],
+      ["Utility schedule", "Havatec lists 400 V three-phase service, 3 kW, 16 A and 85 normal liters of compressed air per minute per Twister. Two machines plus a 2.5 kW prework line total 8.5 kW before ancillary loads. Confirm US voltage, frequency, conformity, pressure, air quality and compressor demand with the integrator."],
+      ["Compare alternatives", "Bercomex Flora BouquetMaster uses displayed placement instructions, horizontal holders, binding and cutting for flat bouquets. Trial it for a separate product tier. For custom robotic insertion, require independent repeat trials on flexible, wet, overlapping stems before removing any manual placement positions from the labor budget."]
+    ],
+    "refs": [
+      ["Staffed project", "https://www.havatec.com/en/news/the-havatec-hand-tied-bouquet-machine"],
+      ["Listed dimensions", "https://www.used-machines.com/havatec-twister/gm-230-94911"],
+      ["Utility schedule", "https://www.havatec.com/images/files/Havatec_Policy_EN.pdf#page=2"],
+      ["BouquetMaster", "https://bercomex.com/en/solutions/complete-production-line/flora-bouquetmaster/"],
+      ["FloraBot concept", "https://florabot.us/how-it-works"]
+    ]
+  },
+  {
+    "title": "Protect the bouquet through final handoff",
+    "intro": "A wrapped bouquet can still be wrong, bruised or late. Separate mechanical sleeving from premium finishing and count a completed order only after the gift, card, destination and delivery window match.",
+    "body": [
+      ["Inspect before paper", "Capture the flower heads and stem ends while both remain visible. Compare programmed counts with placement history and inspect for missing heads, incorrect colors, crushed petals, exposed foliage and loose ties. Overlapping flowers can defeat a single camera. Divert uncertain work to a staffed bench and preserve its order identity."],
+      ["Choose the sleeve", "The Havatec SleevR indexes and lifts bunches before pulling them stem-first into paper or plastic sleeves. The four-station version advertises up to 4,500 per hour. A smaller operator-fed Mecaflor Ø220 model occupies about 1.01 × 0.77 m and specifies a 23 cm introduction opening. Verify fit with the largest actual bouquet."],
+      ["Preserve hydration", "For FloraLife Bouquet Wraps 2.0, the supplier specifies at least two hours of prior bouquet hydration, then a ten-second soak of the fitted pad before bagging. At 500 gifts per hour, that method needs 1,000 wet holding positions in steady operation. Confirm leakage and vase life using actual courier routes."],
+      ["Separate routes", "DERO FlowerCollector places whole bunches into buckets. A downstream cell can box filled buckets for trade. Gift orders instead need a matched message, protected stem ends, a restraint inside the carrier and route verification. Time these actions with real packaging, including oversized orders and reprints."],
+      ["Acceptance trial", "Run repeated batches across small, standard and bulky recipes. Log rejects by reason, missed pickups, wrap jams, changeovers, downtime and labor per accepted order. Test order recovery after a jam or a missing variety. Compare arrival photographs and display life with matched hand-finished controls."]
+    ],
+    "refs": [
+      ["SleevR", "https://www.havatec.com/en/machines/sleevr-sleeving-machine"],
+      ["Mecaflor", "https://www.mecaflor.com/en/our-machines/wrapping/sleeving-machine-for-flower-bouquets/"],
+      ["FloraLife wrap", "https://floralife.com/wp-content/uploads/2021/11/FloraLife%C2%AE-Bouquet-Wraps-2.0_Traditional_NA_Sell-Sheet_11.16.2022.pdf#page=1"],
+      ["FlowerCollector", "https://www.dero-groep.nl/en/products/flowercollector/"],
+      ["Bucket in box", "https://www.dero-groep.nl/en/products/flowerbucket-in-box/"]
+    ]
+  }
+]

@@ -1,0 +1,96 @@
+export const places = [
+  'Campus',
+  'Rose house',
+  'Tulips',
+  'Cold chain',
+  'NYC hub',
+  'Bouquet line',
+  'Recipe',
+  'Vertical farm',
+]
+export const ids = ['campus', 'rose', 'tulip', 'cold', 'hub', 'line', 'recipe', 'indoor']
+export const titles = [
+  'Growing campus',
+  'Rose house',
+  'Tulip forcing',
+  'Grade & chill',
+  'Fulfillment hub',
+  'Bouquet line',
+  'Recipe studio',
+  'Vertical farm',
+]
+export const subtitles = [
+  'New Jersey · 330 × 300 m study parcel',
+  'New Jersey · 9.6 m Venlo span',
+  'New Jersey · Compressed process section',
+  'New Jersey · 36 × 22 m section',
+  'Queens · 50 × 34 m floor',
+  'Queens · 17.1 m reference line',
+  'Queens · Stem placement study',
+  'Queens · Three-tier lisianthus trial',
+]
+export const chapters = [0, 0, 4, 9, 8, 12, 12, 18]
+export const expl = [
+  [
+    'The rose program needs 10,720 m² of productive crop zone, including row lanes. Confirm the yield basis before sizing beds. Five 1.2 m beds per 9.6 m span divide the gutter space from the harvest lanes. Open the Rose house for a section.',
+    'An intensive lisianthus program uses 6,239 m². Test a slower crop below. The total building covers just 8,986 m² before aisles and access.',
+    'Supporting stems need 10,452 m² of growing area. Keep root-cooled alstroemeria separate from other staples, with its own crop support and harvest procedure.',
+    'Reserve 4,750 m² for hydrangeas and 1,378 m² for peonies, with separate dormant stock. The accent block in the northeast takes another 2,821 m² of canopy.',
+    'Prechilled bulbs go to pin trays, dark rooting, then greenhouse finishing. The two functions have different space requirements. Test planting density in Tulips.',
+    'Wet intake, grading, cooling and controlled truck loading. A 134.4 × 40 m concept hall reserves room for support functions. Cold chain shows a section of the process.',
+    'Cooling, heat, water storage and controls need two independent paths for critical functions. The four tanks illustrate a service yard. Their final volume depends on the site.',
+  ],
+  [
+    'This cutaway follows a Dutch rose trial. Two roof ridges span a 9.6 m truss. At 6.68 m, columns leave space for screens, vent drives and distribution pipes.',
+    'At 80% light delivery, fifteen 2,150 µmol/s lights supply about 234 µmol/m²/s over the 110.4 m² crop strip shown. The calculator sizes the full rose block separately.',
+    'Rooted cuttings sit in elevated substrate gutters 0.60 m high. Four rows share each bed. Inspect dripper uniformity, root-zone salts and drainage by valve group.',
+    'The picker selects bud stage and stem length from a mobile platform. Allow about 15 direct labor hours a day at 450 qualifying stems an hour across the full farm.',
+    'An experimental arm estimates bud position and approaches the target. A published 20-trial study used open blooms. Book no commercial output until blind tests with closed buds pass.',
+    'Identify each cut lot at the trolley, transfer it into clean water, then record time and grade at intake. Reconcile bundle counts before blending cultivars.',
+  ],
+  [
+    'The Falcon reference uses machine vision to orient and place bulbs. At 5,000 bulbs per hour and 70% utilization, the design needs about 935 machine hours annually at 90% grade.',
+    'Receive prechilled stock against a supplier program. Model 21 days of rooting around 5°C. Check roots and cultivar readiness before releasing each lot to the greenhouse.',
+    'Moving benches use a lift between levels. Size queue buffers for a blocked aisle and keep a manual recovery route. Each 600 × 400 mm tray carries up to 80 bulbs in this study.',
+    'Model four weeks of finishing after rooting. Adjust the cycle below to see tray occupancy change. Keep a plant-by-date schedule for each cultivar and keep later lots accessible.',
+    'Lift market-ready tulips by bulb. An automatic tray emptying system needs uniform maturity. Separate the bulb before grading and tying. Route short or broken stems to inspection.',
+    'Return used trays on the dirty side. Remove roots, clean, inspect and release before reuse. Washer speed alone cannot prove sanitation or tray compatibility.',
+  ],
+  [
+    'Four cameras illustrate a modern grader. A six-bin layout uses legacy equipment as a space reference. Route branching stems and oversized heads to manual review.',
+    'Pull air through vented cartons and check core temperature. The calculation below uses a hypothetical 20°C start and 1°C air. The model does not apply to wet carts.',
+    'Keep upright wet tulips in a separately controlled 2–5°C short chain. Dry roses may use 0–1°C. Keep tender tropical flowers out of these rooms.',
+    'Run matched lots at 20°C with a 12-hour day. Score opening, bent neck, browning and display life at the actual arrival stage. Compare local and shipped stems blind.',
+    'Used buckets stay on the wash side. Inspect and release before refilling. A 700-bucket/h filler at 70% output handles about 490 an hour before size changes.',
+    'Each slim-stem cart is modeled at 16 buckets of 30 stems. A 49-cart wave occupies about 118 m² gross. Bulky flowers, imperfect fills and sorting reduce capacity.',
+  ],
+  [
+    'Scan the manifest and read representative core temperatures. The 142.5 m² holding area takes one modeled 49-cart wave, allowing space for movement and grade segregation.',
+    'Each 21 × 6 m lane reserves space for a three-table bouquet machine with shared service aisles. The detail view shows an isolated lane with extra access.',
+    'Two additional bays give a four-line ceiling. Reserve machines, labor, compressed air and qualified upstream stock before counting the added capacity.',
+    'Manual designers handle event work, outsize heads, custom mechanics and rework. These workers do not count toward modeled line capacity.',
+    'Eight bench positions check order, card, stem protection, packaging and route label. A 40-second process at 80% availability gives 72 gifts per station-hour.',
+    'Assign packed gifts to courier slots. The model assumes 15 stops per courier shift. It reserves route capacity without estimating travel times or neighborhood coverage.',
+  ],
+  [
+    'Three operators load divided rotary tables. The recipe controls which stems enter each pocket. Loading, grade checks and replenishment still need people.',
+    'The guided belt holds stems for a common cut. A separate conveyor takes trimmings away. Bent stems and dense branching need a manual bypass.',
+    'Nine sections bring flower groups together around a center. The motion illustrates a hand-tied spiral. Actual gripper paths and force limits require a supplier trial.',
+    'The binder winds elastic around the gathered stems. Test tie height and retention on wet stems, then check for bruising and slippage after transport.',
+    'Verify the finished bouquet against the order. Apply a sleeve, protective hydration system and card. Scan the final route label before release to the courier.',
+  ],
+  [
+    'Four crop families share one tie point. Change the stem counts to rebuild the 3D bouquet, update line loading and calculate the gift stock required for the shift.',
+    'Tulips continue elongating after cutting. Set a height allowance by cultivar and evaluate the silhouette after delivery.',
+    'Lisianthus can carry several flowers on one stem. The model shows one representative head per stem. Check branching and weight in a physical sample.',
+    'Supporting stems add visual volume and spacing. Trial stem stiffness, insertion and neck clearance for each substitution.',
+  ],
+  [
+    'Nine 2.4 × 1 m sections over three levels give 21.6 m² of planted area at 1.65 m vertical pitch. Count lift space and access in the full layout.',
+    'Five bars per section illustrate distributed light. Vary the intensity and photoperiod below to test lamp load. Compare the measured light at crop height with the design target.',
+    'Adjustable mesh supports the stems as they grow. Test how the net comes off without snagging side branches at harvest.',
+    'Drip supply and gravity return run separately. Meter each level and keep a way to isolate leaks before reusing the water.',
+    'Air must reach the lower leaves on every level. Measure cooling, fan and moisture-removal power separately. The meter below only counts lamps.',
+    'A worker platform illustrates the reach problem. Test against a lift that brings whole crop modules down for harvest. Obtain engineering review for raised access.',
+  ],
+]

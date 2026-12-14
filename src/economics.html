@@ -1,0 +1,1115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NYC flower business · integrated economics</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          15px/1.45 system-ui,
+          sans-serif;
+        background: #f6f6ef;
+        color: #203b33;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        width: min(1220px, 94%);
+        margin: 20px auto 40px;
+      }
+      header {
+        background: #133e34;
+        color: #fff;
+        border-radius: 9px;
+        padding: 25px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1,
+      h2,
+      h3 {
+        font: normal 36px/1.15 Georgia;
+        letter-spacing: -0.6px;
+        margin-top: 8px;
+      }
+      h2 {
+        font-size: 25px;
+        margin: 20px 0 10px;
+      }
+      h3 {
+        font-size: 20px;
+      }
+      header p {
+        max-width: 820px;
+        margin-top: 10px;
+        color: #e1ebe4;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 1.6px;
+        color: #dbebb2;
+        font-weight: bold;
+      }
+      button,
+      input,
+      select,
+      a {
+        font: inherit;
+        border: 1px solid #b6c0b8;
+        border-radius: 6px;
+        background: #fff;
+        color: #153c30;
+        padding: 8px;
+        min-width: 0;
+      }
+      button,
+      a {
+        font-size: 13px;
+        font-weight: 650;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      button:hover,
+      button[aria-pressed='true'] {
+        background: #e4eed1;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 17px 0;
+      }
+      input,
+      select {
+        font-size: 16px;
+        display: block;
+        width: 100%;
+        margin-top: 4px;
+        background: #fbfcfc;
+        color: #164d75;
+        font-weight: 600;
+      }
+      input:invalid {
+        background: #fce6df;
+      }
+      label {
+        font-size: 12px;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        min-width: 0;
+        font-weight: 600;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: 335px minmax(0, 1fr);
+        gap: 20px;
+        align-items: start;
+      }
+      article,
+      aside {
+        min-width: 0;
+        background: white;
+        border: 1px solid #d6ded4;
+        border-radius: 9px;
+        padding: 18px;
+      }
+      aside summary {
+        font-weight: 650;
+        cursor: pointer;
+      }
+      details {
+        border-top: 1px solid #c5d2c9;
+        padding: 14px 0;
+      }
+      details div {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+        margin-top: 10px;
+      }
+      aside p,
+      article p,
+      footer {
+        font-size: 13px;
+        color: #465e56;
+        margin: 11px 0;
+      }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        align-items: center;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+      }
+      td,
+      th {
+        text-align: right;
+        font-size: 13px;
+        padding: 8px 5px;
+        border-bottom: 1px solid #dce4de;
+        overflow-wrap: anywhere;
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+        width: 31%;
+      }
+      th {
+        font-size: 12px;
+        background: #285249;
+        color: #fff;
+      }
+      tr.sub {
+        font-weight: 650;
+        background: #edf4e2;
+      }
+      .red {
+        color: #99391c;
+      }
+      #warn,
+      .spot {
+        padding: 12px 15px;
+        background: #f8eee3;
+        border-left: 3px solid #aa5433;
+        font-size: 14px;
+        margin: 8px 0 15px;
+      }
+      .top a,
+      nav a {
+        display: none;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+      .cards div {
+        padding: 14px 13px;
+        background: #204d41;
+        color: #fff;
+        border-radius: 6px;
+        font-size: 12px;
+      }
+      .cards div + div {
+        background: #394e4c;
+      }
+      .cards strong {
+        font: normal 28px Georgia;
+        display: block;
+        margin-top: 5px;
+        color: #eff7c9;
+      }
+      .focus {
+        max-width: 270px;
+      }
+      @media (max-width: 970px) {
+        .cols {
+          grid-template-columns: 1fr;
+        }
+        article {
+          grid-row: 1;
+        }
+        .top a,
+        nav a {
+          display: block;
+        }
+      }
+      @media (max-width: 580px) {
+        body {
+          font-size: 14px;
+        }
+        main {
+          width: 97%;
+          margin-top: 7px;
+        }
+        article {
+          padding: 10px 7px;
+        }
+        header {
+          padding: 17px;
+        }
+        nav {
+          gap: 6px;
+        }
+        button,
+        a {
+          font-size: 12px;
+          padding: 7px;
+        }
+        h1 {
+          font-size: 29px;
+        }
+        .cards div {
+          font-size: 11px;
+          padding: 9px 6px;
+        }
+        .cards strong {
+          font-size: 19px;
+        }
+        td,
+        th {
+          font-size: 11px;
+          padding: 7px 2px;
+        }
+        td:first-child,
+        th:first-child {
+          width: 26%;
+        }
+        table:has(th:nth-child(2):last-child) td:first-child,
+        table:has(th:nth-child(2):last-child) th:first-child {
+          width: 60%;
+        }
+        .cards strong {
+          font-size: clamp(14px, 4.35vw, 19px);
+        }
+        h2 {
+          font-size: 22px;
+        }
+        .top {
+          flex-wrap: wrap;
+        }
+        .focus {
+          max-width: 100%;
+        }
+      }
+      @media print {
+        body,
+        main,
+        header,
+        header p,
+        .eyebrow {
+          color: black;
+          background: white;
+        }
+        main {
+          width: 100%;
+        }
+        nav,
+        button,
+        a {
+          display: none !important;
+        }
+        .cols {
+          display: block;
+        }
+        details {
+          break-inside: avoid;
+        }
+        details div {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        aside {
+          break-after: page;
+        }
+        tr,
+        table {
+          break-inside: avoid;
+        }
+        th,
+        .cards div,
+        .cards div + div,
+        .cards strong {
+          color: #111;
+          background: #fafafa;
+        }
+        article,
+        aside {
+          border: none;
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="eyebrow">NEW YORK CITY &nbsp; / &nbsp; FLOWERS &nbsp; / &nbsp; DEC 2026</div>
+        <h1>What does owning the farm earn?</h1>
+        <p>
+          Sell the same flowers to the same five boroughs under four production plans. This independent
+          model starts with the premium sales target. Shift and rack settings do not carry over. Test the
+          smaller order book, pricing, crop losses and slower sales before committing capital.
+        </p>
+      </header>
+      <nav id="presets"></nav>
+      <noscript
+        >Open in a browser with JavaScript enabled, or read the companion PDF for the calculated
+        cases.</noscript
+      >
+      <div id="warn" hidden>Fix the highlighted inputs. Results are paused.</div>
+      <div class="cols">
+        <aside id="assume">
+          <div class="top">
+            <h3>Assumptions</h3>
+            <a href="#out">See results ↑</a>
+          </div>
+          <p>
+            Each preset resets every input. Manual edits persist until reset or reload. Download a CSV to
+            keep a scenario.
+          </p>
+          <label
+            >Retail assortment<select id="mix">
+              <option value="0">Broad assortment</option>
+              <option value="1">Four core groups</option>
+            </select></label
+          >
+          <label
+            >Operating ramp to mature sales<select id="pace">
+              <option value="0">35 / 60 / 82 / 100%</option>
+              <option value="1">70 / 85 / 95 / 100%</option>
+            </select></label
+          >
+          <p>
+            Sales volumes resize the site. Changing utilization holds the built plant fixed and reduces
+            shipments. Delivery and service are included in all prices except gifts.
+          </p>
+          <div id="fields"></div>
+          <div class="top"><a href="#out">See results ↑</a><button id="save">Export CSV</button></div>
+        </aside>
+        <article id="out">
+          <div class="top">
+            <label class="focus"
+              >Detailed results for<select id="model">
+                <option value="0">Buy all finished stems</option>
+                <option value="1">NJ core + buy specialties</option>
+                <option value="2" selected>Grow all in New Jersey</option>
+                <option value="3">Grow all in Queens</option>
+              </select></label
+            ><a href="#assume">Edit inputs ↓</a>
+          </div>
+          <div id="report" aria-live="polite"></div>
+        </article>
+      </div>
+      <footer>
+        Decision model in nominal USD, excluding sales tax. Calendar runs from first commercial shipment.
+        No exit value or refinancing assumed. Construction prices, equipment performance, attainable
+        orders, staffing and crop economics need validation. Costs use the initial design assumptions.
+        Changing a shift or crop in the 3D model does not change these inputs.
+      </footer>
+    </main>
+    <script>
+      const plan = {
+        pace: 0,
+        mix: 0,
+        gift: 180000,
+        subs: 2500,
+        biz: 200,
+        events: 120,
+        bulk: 600000,
+        ticket: 85,
+        fee: 12,
+        repeat: 68,
+        account: 260,
+        event: 6500,
+        spot: 1.55,
+        drop: 17,
+        ad: 16,
+        credit: 3,
+        source: 100,
+        shrink: 12,
+        harvest: 80,
+        grade: 100,
+        build: 100,
+        nj: 15.2,
+        city: 19,
+        realty: 364,
+        wage: 100,
+        leverage: 40,
+        rate: 8,
+        life: 12,
+        tax: 28,
+        load: 100,
+      }
+      const modes = ['Purchased stems', 'Core crops in NJ', 'All crops in NJ', 'All crops in Queens']
+      const product = ['Gift bouquets', 'Home subscription', 'Weekly business', 'Events', 'Florist stems']
+      // crop, external $/delivered stem, qualifying output per canopy m², NJ kWh/m², indoor kWh/m², crop inputs per gross qualifying stem, NJ built system $/m², core fraction
+      const crops = [
+        ['Roses', 1.1, 230, 435, 1260, 0.13, 520, 0.85],
+        ['Tulips', 0.95, 850, 100, 450, 0.67, 560, 0.9],
+        ['Lisianthus', 1.6, 365, 480, 1230, 0.23, 535, 0.85],
+        ['Other staples', 0.62, 205, 245, 1050, 0.12, 440, 0.55],
+        ['Seasonal accents', 1.9, 120, 205, 900, 0.27, 370, 0],
+        ['Hydrangeas', 2.4, 27, 135, 850, 0.31, 330, 0],
+        ['Peonies', 4.94, 22, 130, 730, 0.9, 360, 0],
+      ]
+      // stems per unit, wholesale normalized to per stem
+      const recipe = [
+        [4, 4, 3, 3, 1.5, 0.4, 0.1],
+        [3, 4, 2, 3, 1.5, 0.4, 0.1],
+        [12, 10, 10, 15, 8, 4, 1],
+        [170, 80, 110, 195, 140, 80, 25],
+        [0.25, 0.25, 0.15, 0.25, 0.09, 0.01, 0],
+      ]
+      const presets = {
+        small: { gift: 85000, subs: 1200, biz: 100, events: 60, bulk: 250000 },
+        base: {},
+        large: { gift: 320000, subs: 5000, biz: 375, events: 220, bulk: 1000000 },
+        big: { gift: 500000, subs: 7500, biz: 600, events: 320, bulk: 1600000 },
+        soft: { load: 70 },
+        stress: { load: 80, ticket: 78, source: 110, drop: 20, ad: 21, build: 120 },
+        up: { ticket: 95, ad: 13, drop: 15, source: 95 },
+        light: { leverage: 0 },
+      }
+      const sum = (a) => a.reduce((x, y) => x + y, 0),
+        dot = (a, b) => sum(a.map((x, i) => x * b[i])),
+        ann = (i, t) => (i === 0 ? 1 / t : i / (1 - (1 + i) ** -t))
+      presets.focus = { mix: 1 }
+      presets.premium = { mix: 1, ticket: 95, fee: 15 }
+      presets.leader = { ...presets.large, ...presets.premium }
+      presets.proven = { ...presets.leader, ad: 13, drop: 15 }
+      presets.lost = { ...presets.leader, load: 80 }
+      presets.strongprice = { ...presets.large, ticket: 95, fee: 15 }
+      presets.bigprice = { ...presets.big, ...presets.premium }
+      presets.lcost = { ...presets.leader, build: 75 }
+      presets.hcost = { ...presets.leader, build: 140 }
+      presets.fee0 = { ...presets.leader, fee: 0 }
+      presets.costly = { ...presets.leader, drop: 22, ad: 21 }
+      presets.lramp = { ...presets.leader, pace: 1 }
+      presets.poorcrop = { ...presets.leader, harvest: 70 }
+      presets.ecity = { ...presets.leader, nj: 20, city: 25 }
+      presets.expensive = { ...presets.leader, source: 125 }
+      presets.labor = { ...presets.leader, wage: 125 }
+      presets.retail = { ...presets.leader, ticket: 85 }
+      presets.lean = { ...presets.leader, mix: 1, bulk: 0 }
+      presets.strain = { ...presets.leader, load: 80, ad: 21, drop: 20, build: 120 }
+      presets.lmix = { ...presets.large, mix: 1 }
+      presets.lgrade = { ...presets.leader, grade: 80 }
+      presets.debt0 = { ...presets.leader, leverage: 0 }
+      presets.cheapq = { ...presets.leader, realty: 182, city: 12 }
+      presets.cautious = { ...presets.premium, ad: 21, drop: 20 }
+      presets.usual = { ...presets.leader, ad: 21, drop: 20 }
+      presets.waste = { ...presets.lmix, shrink: 20 }
+      presets.fresh = { ...presets.leader, harvest: 90 }
+      presets.early = { ...presets.small, ...presets.premium }
+      presets.giftsonly = { ...presets.leader, biz: 0, bulk: 0, events: 0, subs: 0 }
+      function site(v, k) {
+        const city = k == 3,
+          own = k > 0,
+          core = k == 1,
+          w = v.wage / 100,
+          b = v.build / 100
+        const units = [v.gift, 12 * v.subs, 50 * v.biz, v.events, v.bulk]
+        const recipes = recipe.map((a, i) =>
+          v.mix === 1 && i < 2 ? (i === 0 ? [4, 5, 4, 3, 0, 0, 0] : [3, 5, 3, 3, 0, 0, 0]) : a,
+        )
+        const counts = crops.map((c, j) =>
+            dot(
+              units,
+              recipes.map((a) => a[j]),
+            ),
+          ),
+          total = sum(counts),
+          scale = total / 5000000
+        const fr = crops.map((c) => (core ? c[7] : +own)),
+          local = dot(counts, fr),
+          share = local / total
+        const per = counts.map((n, i) => (n * fr[i]) / (v.harvest / 100)),
+          areas = per.map((n, i) => n / ((crops[i][2] * v.grade) / 100))
+        const area = sum(areas),
+          lot = area / 30000
+        const ext = counts.map(
+          (n, i) => (((n * (1 - fr[i])) / (1 - v.shrink / 100)) * crops[i][1] * v.source) / 100,
+        )
+        const factor = scale ** 0.68
+        const hub = 13000 * factor,
+          land = own && !city ? 1.65e6 * lot ** 0.72 : 0
+        const sqft = city ? area / 0.09290304 / 0.65 / 3 + hub : 0
+        const building = sqft * v.realty
+        const util = own ? (city ? 3.6e6 : 2.7e6) * lot ** 0.72 * b : 0
+        const grow =
+          dot(
+            areas,
+            crops.map((c) => (city ? 755 : c[6])),
+          ) * b
+        const bot = own ? b * (2.5e6 * lot ** 0.55 + 138 * area) : 0
+        const cold = b * (1.35e6 * factor + (own ? 1.25e6 * lot ** 0.65 : 0))
+        const line = b * (1.1e6 + 2.45e6 * scale ** 0.78)
+        const tech = b * (0.72e6 * factor + (own ? 1.05e6 * lot ** 0.55 : 0))
+        const direct = util + grow + bot + cold + line + tech
+        const soft = direct * (city ? 0.28 : own ? 0.23 : 0.2),
+          installed = land + building + direct + soft
+        const debt = (installed * v.leverage) / 100,
+          r = v.rate / 100,
+          term = v.life,
+          pmt = debt * ann(r, term)
+        const carry = debt * r * 0.5 * (city ? 2.5 : own ? 2 : 1)
+        const launch = b * ((own ? 3.5e6 : 1.1e6) + (own ? 1.35e6 : 0.4e6) * factor)
+        const dep =
+          ((util + grow + 0.5 * cold) / 18 + (bot + line + tech + 0.5 * cold) / 8) * (1 + soft / direct) +
+          (building * 0.8) / 35
+        const reserve =
+          (bot + line + tech + 0.5 * cold) * 0.055 + (util + grow + 0.5 * cold) * 0.012 + building * 0.008
+        const fteFarm = own ? 6 + (city ? 24 : 28) * lot ** 0.8 : 0,
+          fteHub = 7 + 13 * factor,
+          fteCorp = 7 + 10 * factor
+        const farmLabor = fteFarm * 78000 * w,
+          hubLabor = fteHub * 71000 * w,
+          corpLabor = fteCorp * 108000 * w
+        const kwh =
+          dot(
+            areas,
+            crops.map((c) => c[city ? 4 : 3]),
+          ) + (own ? 0.28e6 * factor : 0)
+        const utilities = (kwh * (city ? v.city : v.nj)) / 100 + (city ? 0 : area * 10)
+        const plant = dot(
+          per,
+          crops.map((c) => c[5]),
+        )
+        const service = direct * 0.027 + installed * 0.011
+        const premises = city ? building * 0.021 : hub * (28.26 + 9)
+        const extra = corpLabor + (0.42e6 + 0.47e6 * factor) + (own ? 0.48e6 : 0.12e6)
+        const hubPower = (0.36e6 * factor * v.city) / 100
+        const inbound = own && !city ? 120000 * lot ** 0.45 + 0.047 * local : 0
+        const fixedProduce =
+          farmLabor + utilities + plant + service + premises + hubLabor + hubPower + inbound
+        const fixed = fixedProduce + extra
+        const unitPrice = [v.ticket + v.fee, v.repeat, v.account, v.event, v.spot]
+        const bill = units.map((n, i) => n * unitPrice[i])
+        const refunds = (dot(bill, [1, 1, 0.5, 0.5, 0.5]) * v.credit) / 100
+        const net = bill.map((n, i) => n * (1 - ((i < 2 ? 1 : 0.5) * v.credit) / 100)),
+          rev = sum(net)
+        const pack = dot(units, [5.25, 3.5, 20, 900, 0.07])
+        const craft = dot(units, [2.25, 1.25, 37, 1850, 0.025]) * w
+        const delivery = dot(units, [v.drop, 0.70588235 * v.drop, 34, 470, 0.09])
+        const merchant = dot(bill, [0.03, 0.03, 0.012, 0.015, 0.006]) + 0.3 * (units[0] + units[1])
+        const marketing = dot(units, [v.ad, 4, 12, 420, 0.035])
+        const purchased = sum(ext),
+          directVar = pack + craft + delivery + purchased
+        const contrib = rev - directVar - merchant - marketing
+        const working = ((directVar + fixedProduce + extra + merchant + marketing) / 12) * 1.6
+        function period(load, year) {
+          const gp = (rev - directVar) * load - fixedProduce,
+            ebitda = contrib * load - fixed
+          const ebit = ebitda - dep
+          const bal =
+            year > term
+              ? 0
+              : r === 0
+                ? debt * (1 - (year - 1) / term)
+                : (pmt * (1 - (1 + r) ** -(term - year + 1))) / r
+          const interest = bal * r,
+            principal = year <= term ? Math.max(0, pmt - interest) : 0,
+            pretax = ebit - interest,
+            taxes = (Math.max(pretax, 0) * v.tax) / 100,
+            ni = pretax - taxes
+          const cash = ni + dep - principal - reserve
+          return {
+            load,
+            net: rev * load,
+            gp,
+            gm: gp / (rev * load),
+            ebitda,
+            em: ebitda / (rev * load),
+            dep,
+            ebit,
+            interest,
+            principal,
+            pretax,
+            taxes,
+            ni,
+            nm: ni / (rev * load),
+            cash,
+          }
+        }
+        const y = period(v.load / 100, 4),
+          ramp = (v.pace === 1 ? [0.7, 0.85, 0.95, 1] : [0.35, 0.6, 0.82, 1]).map((l, i) =>
+            period((l * v.load) / 100, i + 1),
+          )
+        const draw = -Math.min(
+          0,
+          ...ramp.slice(0, 3).map((a, j) => sum(ramp.slice(0, j + 1).map((x) => x.cash))),
+        )
+        const opening = installed + carry + launch + working,
+          funding = opening + draw
+        const breakE = contrib > 0 ? fixed / contrib : Infinity,
+          breakN = contrib > 0 ? (fixed + dep + y.interest) / contrib : Infinity
+        const multiple = funding - debt
+        const roic = (y.ebit - (Math.max(y.ebit, 0) * v.tax) / 100) / funding
+        const target = v.ticket + -y.pretax / (((v.gift * v.load) / 100) * (1 - v.credit / 100 - 0.03))
+        const price10 =
+          v.ticket +
+          ((0.1 * y.net) / (1 - v.tax / 100) - y.pretax) /
+            (((v.gift * v.load) / 100) *
+              (1 - v.credit / 100 - 0.03 - ((1 - v.credit / 100) * 0.1) / (1 - v.tax / 100)))
+        const spotCosts = recipes.map(
+          (a) =>
+            (dot(
+              a,
+              crops.map((c) => c[1]),
+            ) *
+              v.source) /
+            100 /
+            (1 - v.shrink / 100),
+        )
+        const spent = fixedProduce - hubLabor - premises - hubPower + (purchased * v.load) / 100
+        const marginCash = (y.ebitda - reserve - y.taxes) / (pmt || 1)
+        const eqCash = y.cash / multiple
+        const baseCost = spent / ((total * v.load) / 100)
+        const footprint = installed + working + launch + carry
+        const avgTicket = v.ticket + v.fee
+        return {
+          k,
+          units,
+          counts,
+          total,
+          scale,
+          fr,
+          local,
+          share,
+          per,
+          areas,
+          area,
+          ext,
+          hub,
+          land,
+          sqft,
+          building,
+          util,
+          grow,
+          bot,
+          cold,
+          line,
+          tech,
+          direct,
+          soft,
+          installed,
+          debt,
+          pmt,
+          carry,
+          launch,
+          dep,
+          reserve,
+          fteFarm,
+          fteHub,
+          fteCorp,
+          farmLabor,
+          hubLabor,
+          corpLabor,
+          kwh,
+          utilities,
+          plant,
+          service,
+          premises,
+          extra,
+          hubPower,
+          inbound,
+          fixedProduce,
+          fixed,
+          unitPrice,
+          bill,
+          refunds,
+          net,
+          rev,
+          pack,
+          craft,
+          delivery,
+          merchant,
+          marketing,
+          purchased,
+          directVar,
+          contrib,
+          working,
+          y,
+          ramp,
+          draw,
+          opening,
+          funding,
+          breakE,
+          breakN,
+          multiple,
+          roic,
+          target,
+          price10,
+          spotCosts,
+          spent,
+          marginCash,
+          eqCash,
+          baseCost,
+          footprint,
+          avgTicket,
+        }
+      }
+      const gid = (id) => document.getElementById(id),
+        n = (x, d = 0) =>
+          x.toLocaleString('en-US', { maximumFractionDigits: d, minimumFractionDigits: d }),
+        usd = (x, d = 2) => (x < 0 ? '−' : '') + '$' + n(Math.abs(x), d),
+        mil = (x) => usd(x / 1e6) + 'M',
+        pc = (x) => (Number.isFinite(x) ? n(100 * x, 1) + '%' : 'n/a')
+      const groups = [
+        [
+          'Demand at full capacity',
+          [
+            ['load', 'Utilization (%)', 20, 100],
+            ['gift', 'Gifts / year', 5000, 1000000],
+            ['subs', 'Home subscribers', 0, 50000],
+            ['biz', 'Weekly sites', 0, 5000],
+            ['events', 'Events / year', 0, 5000],
+            ['bulk', 'Trade stems / yr', 0, 10000000],
+          ],
+          'Subscribers receive 12 drops, businesses receive 50. Events use 800 stems on average. Trade stems are separate sales.',
+        ],
+        [
+          'Sales & delivery',
+          [
+            ['ticket', 'Gift flowers ($)', 20, 400],
+            ['fee', 'Gift fee ($)', 0, 75],
+            ['repeat', 'Home drop ($)', 10, 300],
+            ['account', 'Weekly site ($)', 20, 1500],
+            ['event', 'Event ($)', 500, 50000],
+            ['spot', 'Trade stem ($)', 0.1, 20],
+            ['drop', 'Gift courier ($)', 1, 100],
+            ['ad', 'Gift ads / order ($)', 0, 100],
+            ['credit', 'Gift credits (%)', 0, 25],
+          ],
+          'A subscription route costs 12/17 of a gift stop. Commercial accounts, events and trade receive half the credit rate. Ad spend is blended across first and repeat gifts.',
+        ],
+        [
+          'Crops & staffing',
+          [
+            ['source', 'Buy prices (%)', 30, 300],
+            ['shrink', 'Bought loss (%)', 0, 60],
+            ['harvest', 'Owned sell-through (%)', 30, 100],
+            ['grade', 'Yield vs plan (%)', 40, 180],
+            ['nj', 'NJ power (¢/kWh)', 1, 60],
+            ['city', 'NYC power (¢/kWh)', 1, 60],
+            ['realty', 'Queens ($/ft²)', 1, 1500],
+            ['wage', 'Labor cost (%)', 50, 200],
+            ['build', 'Build costs (%)', 50, 200],
+          ],
+          'Sell-through is the fraction of qualified farm output sold at full use. Grade yield resizes growing area. Build multiplier affects equipment, design, site works and development. Land and building purchases stay fixed.',
+        ],
+        [
+          'Financing',
+          [
+            ['leverage', 'Debt / build (%)', 0, 80],
+            ['rate', 'Annual interest (%)', 0, 30],
+            ['life', 'Loan years', 4, 30, 1],
+            ['tax', 'Effective tax (%)', 0, 55],
+          ],
+          'Interest accrues on half the assumed borrowing during construction. Level annual payments begin in operating year 1. No tax credit on losses.',
+        ],
+      ]
+      const buttons = {
+        leader: 'Premium NYC',
+        usual: '320k higher costs',
+        cautious: '180k higher costs',
+        base: '180k gifts',
+        large: '320k broad',
+        premium: '180k premium',
+        bigprice: '500k premium',
+        lost: '80% sold',
+        fee0: 'Free delivery',
+        hcost: 'Build +40%',
+        lean: 'No wholesale',
+        lmix: '320k lower prices',
+        waste: 'Lower prices + 20% loss',
+        cheapq: 'Lower Queens costs',
+        debt0: 'No debt',
+        fresh: '90% harvest sold',
+        proven: 'Cheaper routes & ads',
+        strain: 'Combined downside',
+      }
+      gid('presets').innerHTML =
+        Object.entries(buttons)
+          .map(([k, s]) => '<button data-case="' + k + '">' + s + '</button>')
+          .join('') + '<a href="#assume">Edit assumptions ↓</a>'
+      gid('fields').innerHTML = groups
+        .map(
+          ([name, fields, note]) =>
+            '<details open><summary>' +
+            name +
+            '</summary><div>' +
+            fields
+              .map(
+                ([k, title, min, max, step]) =>
+                  '<label>' +
+                  title +
+                  '<input type="number" required id="' +
+                  k +
+                  '" min="' +
+                  min +
+                  '" max="' +
+                  max +
+                  '" step="' +
+                  (step || 'any') +
+                  '"></label>',
+              )
+              .join('') +
+            '</div><p>' +
+            note +
+            '</p></details>',
+        )
+        .join('')
+      function pick(key) {
+        document
+          .querySelectorAll('[data-case]')
+          .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.case === key)))
+        const o = { ...plan, ...presets[key] }
+        for (const k in o) gid(k).value = o[k]
+        update()
+      }
+      let csv = []
+      function update() {
+        const error = Array.from(document.querySelectorAll('input')).some((e) => !e.validity.valid)
+        gid('warn').hidden = !error
+        gid('save').disabled = error
+        if (error) {
+          gid('report').innerHTML = '<p>Review input ranges before proceeding.</p>'
+          return
+        }
+        const v = Object.fromEntries(Object.keys(plan).map((k) => [k, Number(gid(k).value)])),
+          all = modes.map((_, k) => site(v, k)),
+          z = all[+gid('model').value],
+          f = v.load / 100,
+          sy = z.y
+        csv = [
+          ['Parameter', 'Value'],
+          ['Detailed design', modes[z.k]],
+          ['Assortment', gid('mix').selectedOptions[0].text],
+          ['Ramp', gid('pace').selectedOptions[0].text],
+          ...groups.flatMap((g) => g[1].map(([k, l]) => [l, v[k]])),
+        ]
+        function table(headers, rows) {
+          csv.push([], headers, ...rows.map((r) => r.map((v) => v.replace(/^\*/, ''))))
+          return (
+            '<table><thead><tr>' +
+            headers.map((s) => '<th>' + s + '</th>').join('') +
+            '</tr></thead><tbody>' +
+            rows
+              .map(
+                (row) =>
+                  '<tr class="' +
+                  (row[0][0] === '*' ? 'sub' : '') +
+                  '">' +
+                  row
+                    .map(
+                      (s) =>
+                        '<td class="' +
+                        (s.startsWith('−') ? 'red' : '') +
+                        '">' +
+                        s.replace(/^\*/, '') +
+                        '</td>',
+                    )
+                    .join('') +
+                  '</tr>',
+              )
+              .join('') +
+            '</tbody></table>'
+          )
+        }
+        const usd0 = (x) => usd(x)
+        function compare(title, fields) {
+          return (
+            '<h2>' +
+            title +
+            '</h2>' +
+            table(
+              ['Item', 'Buy all', 'NJ core', 'NJ all', 'Queens'],
+              fields.map(([l, fn, fmt = mil]) => [l, ...all.map((a) => fmt(fn(a)))]),
+            )
+          )
+        }
+        let h =
+          '<p>' +
+          modes[z.k] +
+          ' · operating year 4</p><div class="cards">' +
+          [
+            ['Total funding', z.funding],
+            ['Net sales', sy.net],
+            ['Net income', sy.ni],
+          ]
+            .map(([l, x]) => '<div>' + l + '<strong>' + mil(x) + '</strong></div>')
+            .join('') +
+          '</div>'
+        h +=
+          '<p>To break even after interest at this load, gift flowers must sell for ' +
+          (z.target > 0 ? usd(z.target) : 'at least $0') +
+          ' before the delivery fee. A 10% net margin requires ' +
+          usd(Math.max(0, z.price10)) +
+          '. This holds volumes, retention and the other channels fixed.</p>'
+        h +=
+          '<div class="spot">' +
+          (sy.cash < 0
+            ? 'Operations still consume ' +
+              mil(-sy.cash) +
+              ' in year 4. Funding only covers startup and peak cumulative cash losses through year 3.'
+            : 'Year 4 generates ' +
+              mil(sy.cash) +
+              ' after debt payments, modeled tax and equipment reserve. This excludes expansion and additional working capital.') +
+          '</div>'
+        h += compare('Income & cash', [
+          ['*Net revenue', (x) => x.y.net],
+          ['Gross margin¹', (x) => x.y.gm, pc],
+          ['EBITDA', (x) => x.y.ebitda],
+          ['EBITDA margin', (x) => x.y.em, pc],
+          ['Operating profit', (x) => x.y.ebit],
+          ['Interest', (x) => x.y.interest],
+          ['*Net income', (x) => x.y.ni],
+          ['Net margin', (x) => x.y.nm, pc],
+          ['Cash after debt', (x) => x.y.cash],
+          ['Net break-even load', (x) => x.breakN, pc],
+          ['Break-even flowers', (x) => Math.max(0, x.target), usd0],
+          ['After-tax operating return²', (x) => x.roic, pc],
+        ])
+        h +=
+          '<p>¹ Before depreciation, after growing or buying, packing, service and delivery. ² After-tax operating profit divided by total funding. A break-even load above 100% is beyond current capacity. Break-even flowers is the required gift price before its fee. The table assumes the same sales for all designs, even where an imported product could command a lower price.</p>'
+        const unitProd = (z.fixedProduce + z.purchased * f) / (z.total * f),
+          recd = (v.ticket + v.fee) * (1 - v.credit / 100),
+          directCost = unitProd * 16 + 5.25 + (2.25 * v.wage) / 100 + v.drop,
+          check = recd - directCost - v.ad - 0.03 * (v.ticket + v.fee) - 0.3
+        h +=
+          '<h2>What one gift earns</h2>' +
+          table(
+            ['16-stem gift', 'USD'],
+            [
+              ['Billed', usd(v.ticket + v.fee)],
+              ['After credits', usd(recd)],
+              ['Stems + hub', usd(unitProd * 16)],
+              ['Packing and flex', usd(5.25 + (2.25 * v.wage) / 100)],
+              ['Last mile', usd(v.drop)],
+              ['*Delivered cost', usd(directCost)],
+              ['*Gross profit', usd(recd - directCost)],
+              ['Ads + fees', usd(v.ad + 0.03 * (v.ticket + v.fee) + 0.3)],
+              ['*Before overhead', usd(check)],
+            ],
+          )
+        h +=
+          '<p>' +
+          usd(unitProd) +
+          ' average production and dispatch cost per sold stem, excluding packaging, flex labor, last mile and depreciation. Every stem shares the same pooled cost. Individual crop margins vary.</p>'
+        h +=
+          '<h2>Only sales inside NYC</h2>' +
+          table(
+            ['Channel', 'Units / yr', 'Unit bill', 'Stems', 'Net sales'],
+            product.map((l, j) => [
+              l,
+              n(z.units[j] * f),
+              usd(z.unitPrice[j]),
+              n(z.units[j] * sum(recipe[j]) * f),
+              mil(z.net[j] * f),
+            ]),
+          )
+        h +=
+          '<p>At two gifts per buyer, this needs ' +
+          n((v.gift * f) / 2) +
+          ' customers. That equals ' +
+          pc((v.gift * f) / 2 / 3334088) +
+          ' of NYC households as a scale check. Subscribers are separate. Delivery fees collected on gifts total ' +
+          mil(v.gift * f * v.fee) +
+          ' before credits. Gift courier costs total ' +
+          mil(v.gift * f * v.drop) +
+          '.</p>'
+        h += compare('Investment & funding', [
+          ['Property', (x) => x.land + x.building],
+          ['Site / grid', (x) => x.util],
+          ['Grow systems', (x) => x.grow],
+          ['Farm robots', (x) => x.bot],
+          ['Cold chain', (x) => x.cold],
+          ['Packing line', (x) => x.line],
+          ['Controls', (x) => x.tech],
+          ['Design & risk', (x) => x.soft],
+          ['*Installed', (x) => x.installed],
+          ['Interest to open', (x) => x.carry],
+          ['Launch & R&D', (x) => x.launch],
+          ['Working capital', (x) => x.working],
+          ['At opening', (x) => x.opening],
+          ['Ramp deficit', (x) => x.draw],
+          ['*Total funding', (x) => x.funding],
+          ['Debt', (x) => x.debt],
+          ['Equity needed', (x) => x.multiple],
+        ])
+        h +=
+          '<h2>' +
+          modes[z.k] +
+          ' · ramp</h2>' +
+          table(
+            ['Year / use', 'Sales', 'EBITDA', 'Net profit', 'Cash'],
+            z.ramp.map((a, j) => [
+              'Y' + (j + 1) + ' / ' + pc(a.load),
+              mil(a.net),
+              mil(a.ebitda),
+              mil(a.ni),
+              mil(a.cash),
+            ]),
+          )
+        h += compare('Annual operating costs', [
+          ['Bought stems', (x) => x.purchased * f],
+          ['Plants / inputs', (x) => x.plant],
+          ['Farm payroll', (x) => x.farmLabor],
+          ['Hub payroll', (x) => x.hubLabor],
+          ['Utilities & heat', (x) => x.utilities + x.hubPower],
+          ['Upkeep / sites', (x) => x.service + x.premises],
+          ['NJ transport', (x) => x.inbound],
+          ['Packaging', (x) => x.pack * f],
+          ['Flex & design', (x) => x.craft * f],
+          ['Local delivery', (x) => x.delivery * f],
+          ['*Gross profit', (x) => x.y.gp],
+          ['Payment fees', (x) => x.merchant * f],
+          ['Marketing', (x) => x.marketing * f],
+          ['Central costs', (x) => x.extra],
+          ['*EBITDA', (x) => x.y.ebitda],
+          ['Depreciation', (x) => x.dep],
+          ['Tax', (x) => x.y.taxes],
+          ['Debt service', (x) => x.pmt],
+          ['Replacement reserve', (x) => x.reserve],
+        ])
+        h +=
+          '<h2>Crop requirements · ' +
+          modes[z.k] +
+          '</h2>' +
+          table(
+            ['Group', 'Sold', 'Own %', 'Farm m²', 'Buy cost'],
+            crops.map(([l], j) => [l, n(z.counts[j] * f), pc(z.fr[j]), n(z.areas[j]), mil(z.ext[j] * f)]),
+          )
+        h +=
+          '<p>' +
+          n(z.total * f) +
+          ' stems sold, ' +
+          pc(z.share) +
+          ' grown internally. ' +
+          n(z.area) +
+          ' m² of growing surface and ' +
+          n(z.hub) +
+          ' ft² for packing and dispatch. ' +
+          (z.k === 3 ? n(z.sqft) + ' ft² of purchased real estate in total. ' : '') +
+          n(z.fteFarm + z.fteHub + z.fteCorp) +
+          ' core full-time equivalents plus flex labor and contracted couriers. Business and event customers can request specialty stems under both menus.</p>'
+        h +=
+          '<p>Sales volume alone cannot guarantee holiday availability. A fully owned crop plan assumes predictable orders and seasonal substitutions. Emergency imports, an oversized electrical connection and further robotics development could increase costs.</p>'
+        gid('report').innerHTML = h
+      }
+      document.querySelectorAll('[data-case]').forEach((b) => (b.onclick = () => pick(b.dataset.case)))
+      gid('assume').addEventListener('input', () => {
+        document.querySelectorAll('[data-case]').forEach((b) => b.setAttribute('aria-pressed', 'false'))
+        update()
+      })
+      gid('assume').addEventListener('change', update)
+      gid('model').onchange = update
+      gid('save').onclick = () => {
+        update()
+        const t = csv
+            .map((r) => r.map((s) => '"' + String(s).replaceAll('"', '""') + '"').join(','))
+            .join('\r\n'),
+          a = document.createElement('a')
+        a.download = 'NYC-flowerrun.csv'
+        a.href = URL.createObjectURL(new Blob(['\ufeff' + t], { type: 'text/csv;charset=utf-8;' }))
+        a.click()
+        setTimeout(() => URL.revokeObjectURL(a.href), 2000)
+      }
+      pick('leader')
+    </script>
+  </body>
+</html>
