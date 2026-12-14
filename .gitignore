@@ -1,0 +1,10 @@
+node_modules/
+dist/
+src/assets/
+src/schedules/
+src/sig24.glb
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
